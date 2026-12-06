@@ -8,7 +8,7 @@ from typing import Any
 
 import pandas as pd
 
-import mock_llm
+import llm_client
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,8 +49,8 @@ def _chat(
     if followup is not None:
         messages.append({"role": "user", "content": followup})
     for attempt in range(3):
-        response = mock_llm.post(
-            mock_llm.URL,
+        response = llm_client.post(
+            llm_client.URL,
             headers=HEADERS,
             json={"model": MODEL, "messages": messages, "temperature": 0.0, "max_tokens": max_tokens},
             timeout=10,
@@ -272,7 +272,7 @@ def run_support_copilot() -> None:
     }
     if not documents:
         raise FileNotFoundError(f"No policy documents found in {POLICY_DIR}. Run generate_data.py first.")
-    mock_llm.reset()
+    llm_client.reset()
 
     classifications, extractions = _classify_tickets()
     rag_evaluations = _evaluate_rag(documents)

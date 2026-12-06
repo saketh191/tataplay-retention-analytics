@@ -9,3 +9,12 @@ data/clean/*.csv
 data/tataplay.db*
 outputs/*
 !outputs/.gitkeep
+!outputs/churn_model.joblib
+!outputs/churn_metrics.csv
+!outputs/test_scores.csv
+!outputs/segments.csv
+!outputs/retention_priority.csv
+!outputs/ticket_classification.csv
+!outputs/ticket_extractions.jsonl
+!outputs/rag_eval.csv
+!outputs/retention_briefs.jsonl

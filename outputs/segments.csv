@@ -1,0 +1,2401 @@
+subscriber_id,cluster_id,segment_name,tenure_months,total_spend,recency_days
+TP01119,3,At-Risk Regulars,16,2988.0,23.0
+TP01122,1,New & Low-Spend,1,299.0,12.0
+TP01077,1,New & Low-Spend,6,1044.0,5.0
+TP00183,1,New & Low-Spend,11,5382.0,23.0
+TP01992,1,New & Low-Spend,7,2735.0,0.0
+TP01847,2,Dormant / Lapsed,0,0.0,999.0
+TP02225,1,New & Low-Spend,3,2397.0,5.0
+TP00453,1,New & Low-Spend,6,4995.0,24.0
+TP01911,1,New & Low-Spend,1,498.0,3.0
+TP01529,3,At-Risk Regulars,24,4182.0,18.0
+TP00589,0,Loyal High-Value,36,5088.0,19.0
+TP00029,3,At-Risk Regulars,29,4192.0,11.0
+TP00595,3,At-Risk Regulars,20,1740.0,52.0
+TP00090,0,Loyal High-Value,39,992.0,17.0
+TP01912,3,At-Risk Regulars,15,3996.0,6.0
+TP02075,0,Loyal High-Value,35,2694.0,22.0
+TP00925,3,At-Risk Regulars,21,4192.0,33.0
+TP01909,3,At-Risk Regulars,16,2088.0,17.0
+TP01679,1,New & Low-Spend,7,1797.0,37.0
+TP00425,1,New & Low-Spend,6,3240.0,34.0
+TP00690,3,At-Risk Regulars,28,4995.0,18.0
+TP00720,3,At-Risk Regulars,29,1194.0,11.0
+TP00638,1,New & Low-Spend,5,3392.0,13.0
+TP01369,2,Dormant / Lapsed,0,0.0,999.0
+TP00805,0,Loyal High-Value,40,6288.0,10.0
+TP01566,3,At-Risk Regulars,26,3240.0,47.0
+TP01724,0,Loyal High-Value,38,4794.0,18.0
+TP01114,1,New & Low-Spend,15,1740.0,17.0
+TP01848,3,At-Risk Regulars,13,5485.0,2.0
+TP02308,3,At-Risk Regulars,13,3594.0,1.0
+TP01127,3,At-Risk Regulars,24,2088.0,7.0
+TP00467,1,New & Low-Spend,6,2088.0,27.0
+TP00683,3,At-Risk Regulars,19,5088.0,3.0
+TP00496,3,At-Risk Regulars,21,2088.0,16.0
+TP01943,1,New & Low-Spend,9,1794.0,13.0
+TP01061,1,New & Low-Spend,3,1494.0,19.0
+TP00068,3,At-Risk Regulars,17,1194.0,2.0
+TP01917,1,New & Low-Spend,3,1797.0,26.0
+TP01039,0,Loyal High-Value,42,4192.0,26.0
+TP00153,3,At-Risk Regulars,24,6876.0,21.0
+TP00508,1,New & Low-Spend,9,3888.0,19.0
+TP00379,3,At-Risk Regulars,31,2088.0,22.0
+TP00716,0,Loyal High-Value,44,6288.0,22.0
+TP00438,1,New & Low-Spend,11,3594.0,5.0
+TP01206,0,Loyal High-Value,52,6288.0,17.0
+TP00842,3,At-Risk Regulars,12,5676.0,11.0
+TP00014,3,At-Risk Regulars,30,2980.0,51.0
+TP00998,3,At-Risk Regulars,29,3995.0,24.0
+TP01370,3,At-Risk Regulars,20,1794.0,5.0
+TP01305,0,Loyal High-Value,46,2490.0,11.0
+TP01808,1,New & Low-Spend,12,2490.0,21.0
+TP00646,3,At-Risk Regulars,26,3888.0,27.0
+TP00736,1,New & Low-Spend,10,992.0,38.0
+TP01528,1,New & Low-Spend,8,1488.0,18.0
+TP00066,1,New & Low-Spend,6,2988.0,27.0
+TP01677,0,Loyal High-Value,44,3594.0,9.0
+TP01102,3,At-Risk Regulars,21,5730.0,23.0
+TP00903,1,New & Low-Spend,11,1794.0,26.0
+TP02196,3,At-Risk Regulars,18,2396.0,35.0
+TP01974,3,At-Risk Regulars,16,2694.0,17.0
+TP01590,3,At-Risk Regulars,27,1094.0,140.0
+TP01703,1,New & Low-Spend,4,3196.0,22.0
+TP02059,3,At-Risk Regulars,25,1488.0,17.0
+TP00696,0,Loyal High-Value,32,4388.0,48.0
+TP02398,1,New & Low-Spend,10,2088.0,14.0
+TP02155,1,New & Low-Spend,15,1196.0,5.0
+TP01786,0,Loyal High-Value,45,3576.0,11.0
+TP00632,3,At-Risk Regulars,27,1240.0,30.0
+TP01750,3,At-Risk Regulars,23,1488.0,4.0
+TP01327,1,New & Low-Spend,9,5382.0,3.0
+TP02097,1,New & Low-Spend,1,248.0,5.0
+TP01680,3,At-Risk Regulars,15,3240.0,25.0
+TP00335,3,At-Risk Regulars,18,2245.0,3.0
+TP00740,3,At-Risk Regulars,24,2988.0,14.0
+TP00989,1,New & Low-Spend,9,1794.0,9.0
+TP01216,3,At-Risk Regulars,17,1985.0,18.0
+TP01973,3,At-Risk Regulars,27,1740.0,10.0
+TP00798,1,New & Low-Spend,13,2544.0,48.0
+TP01251,1,New & Low-Spend,9,2691.0,46.0
+TP02162,3,At-Risk Regulars,19,3888.0,9.0
+TP01185,1,New & Low-Spend,10,1488.0,13.0
+TP01851,1,New & Low-Spend,3,1044.0,23.0
+TP00652,3,At-Risk Regulars,14,5088.0,24.0
+TP01179,1,New & Low-Spend,3,1494.0,6.0
+TP01389,0,Loyal High-Value,55,3784.0,16.0
+TP00878,2,Dormant / Lapsed,1,0.0,999.0
+TP01990,0,Loyal High-Value,33,1392.0,65.0
+TP02262,1,New & Low-Spend,13,2396.0,12.0
+TP00137,1,New & Low-Spend,12,3888.0,19.0
+TP01170,3,At-Risk Regulars,17,1495.0,8.0
+TP01383,1,New & Low-Spend,6,1488.0,20.0
+TP01237,3,At-Risk Regulars,17,3485.0,27.0
+TP01602,0,Loyal High-Value,35,3888.0,26.0
+TP01696,3,At-Risk Regulars,27,2245.0,27.0
+TP01782,0,Loyal High-Value,35,6582.0,16.0
+TP01699,1,New & Low-Spend,3,897.0,15.0
+TP00486,3,At-Risk Regulars,29,2088.0,3.0
+TP00430,2,Dormant / Lapsed,0,0.0,999.0
+TP01032,0,Loyal High-Value,42,4182.0,1.0
+TP01325,1,New & Low-Spend,6,2694.0,23.0
+TP01332,0,Loyal High-Value,38,1794.0,11.0
+TP01755,3,At-Risk Regulars,16,2694.0,25.0
+TP02253,3,At-Risk Regulars,25,2490.0,27.0
+TP01187,1,New & Low-Spend,2,2096.0,10.0
+TP01595,0,Loyal High-Value,32,3594.0,14.0
+TP00369,1,New & Low-Spend,6,2088.0,15.0
+TP00233,3,At-Risk Regulars,17,2694.0,4.0
+TP02212,0,Loyal High-Value,45,3888.0,22.0
+TP01880,0,Loyal High-Value,33,1488.0,6.0
+TP00075,0,Loyal High-Value,32,3995.0,13.0
+TP02287,3,At-Risk Regulars,15,3594.0,24.0
+TP00165,3,At-Risk Regulars,17,3888.0,5.0
+TP01949,0,Loyal High-Value,48,5676.0,19.0
+TP00612,3,At-Risk Regulars,22,6876.0,15.0
+TP01845,1,New & Low-Spend,8,1794.0,12.0
+TP01257,0,Loyal High-Value,39,3282.0,5.0
+TP00163,3,At-Risk Regulars,25,5088.0,9.0
+TP00287,0,Loyal High-Value,38,2490.0,4.0
+TP01488,3,At-Risk Regulars,29,1740.0,13.0
+TP00570,3,At-Risk Regulars,22,3730.0,19.0
+TP01244,0,Loyal High-Value,47,3282.0,22.0
+TP01875,0,Loyal High-Value,39,1394.0,24.0
+TP00389,0,Loyal High-Value,50,1796.0,8.0
+TP00943,3,At-Risk Regulars,17,995.0,5.0
+TP00360,0,Loyal High-Value,48,597.0,25.0
+TP00859,0,Loyal High-Value,54,5994.0,27.0
+TP02191,3,At-Risk Regulars,32,2694.0,13.0
+TP00941,1,New & Low-Spend,11,2188.0,15.0
+TP01659,0,Loyal High-Value,37,2490.0,26.0
+TP01006,0,Loyal High-Value,40,1740.0,7.0
+TP01218,3,At-Risk Regulars,23,2988.0,9.0
+TP00372,1,New & Low-Spend,1,599.0,11.0
+TP02028,0,Loyal High-Value,38,3888.0,8.0
+TP01091,3,At-Risk Regulars,21,1794.0,19.0
+TP00581,3,At-Risk Regulars,26,5730.0,8.0
+TP01355,0,Loyal High-Value,60,6582.0,9.0
+TP01419,3,At-Risk Regulars,31,1740.0,12.0
+TP02332,1,New & Low-Spend,8,1796.0,1.0
+TP01412,1,New & Low-Spend,14,1992.0,38.0
+TP00007,0,Loyal High-Value,35,2735.0,32.0
+TP00586,3,At-Risk Regulars,20,3240.0,46.0
+TP00814,1,New & Low-Spend,10,2245.0,0.0
+TP01199,3,At-Risk Regulars,13,4730.0,9.0
+TP01353,0,Loyal High-Value,40,3995.0,32.0
+TP01512,1,New & Low-Spend,8,3282.0,4.0
+TP01837,0,Loyal High-Value,43,2694.0,6.0
+TP02319,3,At-Risk Regulars,26,3594.0,12.0
+TP02285,3,At-Risk Regulars,25,2988.0,9.0
+TP00848,3,At-Risk Regulars,19,1992.0,12.0
+TP01515,0,Loyal High-Value,56,3995.0,24.0
+TP01530,3,At-Risk Regulars,28,1794.0,27.0
+TP01843,1,New & Low-Spend,5,3240.0,16.0
+TP02035,1,New & Low-Spend,3,1347.0,4.0
+TP01445,1,New & Low-Spend,5,3240.0,16.0
+TP01736,1,New & Low-Spend,4,498.0,71.0
+TP02298,1,New & Low-Spend,4,1044.0,10.0
+TP00340,0,Loyal High-Value,38,1392.0,10.0
+TP02004,3,At-Risk Regulars,20,1992.0,50.0
+TP00702,1,New & Low-Spend,13,2788.0,19.0
+TP02160,0,Loyal High-Value,44,6288.0,22.0
+TP00588,3,At-Risk Regulars,21,3282.0,27.0
+TP00100,1,New & Low-Spend,5,1740.0,0.0
+TP02304,3,At-Risk Regulars,30,897.0,6.0
+TP01266,1,New & Low-Spend,16,597.0,48.0
+TP00012,1,New & Low-Spend,2,696.0,15.0
+TP01520,1,New & Low-Spend,8,1194.0,8.0
+TP00731,1,New & Low-Spend,1,498.0,24.0
+TP02348,1,New & Low-Spend,4,597.0,33.0
+TP02003,1,New & Low-Spend,1,449.0,9.0
+TP01550,3,At-Risk Regulars,18,2188.0,85.0
+TP01922,1,New & Low-Spend,14,796.0,25.0
+TP01334,1,New & Low-Spend,4,796.0,20.0
+TP00691,1,New & Low-Spend,10,2988.0,12.0
+TP00791,3,At-Risk Regulars,29,4995.0,19.0
+TP01767,1,New & Low-Spend,3,597.0,27.0
+TP01052,0,Loyal High-Value,45,3485.0,5.0
+TP02357,3,At-Risk Regulars,17,4485.0,14.0
+TP01002,3,At-Risk Regulars,21,1240.0,39.0
+TP01063,3,At-Risk Regulars,26,4192.0,7.0
+TP00659,1,New & Low-Spend,3,696.0,38.0
+TP01019,1,New & Low-Spend,1,299.0,11.0
+TP01300,3,At-Risk Regulars,30,2988.0,18.0
+TP01001,0,Loyal High-Value,47,2188.0,9.0
+TP02062,3,At-Risk Regulars,20,1740.0,7.0
+TP01469,0,Loyal High-Value,56,2788.0,52.0
+TP00626,1,New & Low-Spend,4,796.0,13.0
+TP01897,3,At-Risk Regulars,16,3240.0,12.0
+TP02054,0,Loyal High-Value,35,1794.0,19.0
+TP00039,0,Loyal High-Value,32,3594.0,4.0
+TP00709,0,Loyal High-Value,45,2592.0,11.0
+TP01918,1,New & Low-Spend,13,1488.0,11.0
+TP00661,3,At-Risk Regulars,30,3995.0,14.0
+TP02173,3,At-Risk Regulars,28,1196.0,11.0
+TP01635,0,Loyal High-Value,41,2988.0,13.0
+TP00916,0,Loyal High-Value,41,5730.0,52.0
+TP01961,3,At-Risk Regulars,25,2694.0,12.0
+TP02290,0,Loyal High-Value,38,1392.0,22.0
+TP00833,0,Loyal High-Value,33,5088.0,24.0
+TP00846,0,Loyal High-Value,37,2245.0,19.0
+TP01930,3,At-Risk Regulars,22,1240.0,31.0
+TP01931,0,Loyal High-Value,33,4730.0,4.0
+TP01248,0,Loyal High-Value,51,6876.0,24.0
+TP01065,3,At-Risk Regulars,13,4794.0,23.0
+TP01498,0,Loyal High-Value,35,2988.0,15.0
+TP02033,0,Loyal High-Value,42,3282.0,25.0
+TP00939,3,At-Risk Regulars,27,2995.0,21.0
+TP02183,1,New & Low-Spend,10,1796.0,23.0
+TP00134,3,At-Risk Regulars,18,1488.0,2.0
+TP00501,3,At-Risk Regulars,17,995.0,23.0
+TP00993,3,At-Risk Regulars,22,3196.0,17.0
+TP00751,1,New & Low-Spend,10,4485.0,8.0
+TP01261,1,New & Low-Spend,1,498.0,3.0
+TP01953,1,New & Low-Spend,4,2396.0,11.0
+TP02391,0,Loyal High-Value,42,5676.0,8.0
+TP01762,3,At-Risk Regulars,26,2788.0,25.0
+TP01857,1,New & Low-Spend,11,3594.0,3.0
+TP01567,3,At-Risk Regulars,23,2490.0,11.0
+TP00836,3,At-Risk Regulars,29,1194.0,11.0
+TP02148,1,New & Low-Spend,12,3995.0,14.0
+TP02022,0,Loyal High-Value,46,6876.0,9.0
+TP00726,0,Loyal High-Value,38,2592.0,14.0
+TP01756,3,At-Risk Regulars,26,2490.0,14.0
+TP00747,0,Loyal High-Value,47,3888.0,5.0
+TP02202,0,Loyal High-Value,39,1347.0,23.0
+TP02350,0,Loyal High-Value,36,2995.0,23.0
+TP01955,0,Loyal High-Value,38,2088.0,8.0
+TP00929,1,New & Low-Spend,15,1194.0,0.0
+TP00180,3,At-Risk Regulars,29,2995.0,18.0
+TP00257,1,New & Low-Spend,5,1740.0,12.0
+TP01075,0,Loyal High-Value,56,5676.0,13.0
+TP02061,1,New & Low-Spend,2,996.0,19.0
+TP00073,2,Dormant / Lapsed,0,0.0,999.0
+TP00031,3,At-Risk Regulars,21,2088.0,14.0
+TP01211,3,At-Risk Regulars,17,5485.0,5.0
+TP01821,3,At-Risk Regulars,32,1794.0,9.0
+TP02095,1,New & Low-Spend,6,1240.0,8.0
+TP00647,1,New & Low-Spend,1,348.0,16.0
+TP00592,0,Loyal High-Value,42,5994.0,12.0
+TP02382,0,Loyal High-Value,47,1740.0,25.0
+TP01175,3,At-Risk Regulars,28,1392.0,23.0
+TP02133,1,New & Low-Spend,9,1794.0,0.0
+TP00882,1,New & Low-Spend,13,1495.0,20.0
+TP00502,3,At-Risk Regulars,24,5382.0,6.0
+TP02286,3,At-Risk Regulars,17,1794.0,16.0
+TP00553,3,At-Risk Regulars,29,6876.0,5.0
+TP02000,0,Loyal High-Value,37,1488.0,16.0
+TP00393,1,New & Low-Spend,6,6288.0,23.0
+TP00122,0,Loyal High-Value,54,6876.0,25.0
+TP00598,0,Loyal High-Value,35,3196.0,7.0
+TP00557,0,Loyal High-Value,40,3594.0,19.0
+TP00977,3,At-Risk Regulars,30,1494.0,22.0
+TP02213,1,New & Low-Spend,4,744.0,7.0
+TP01540,3,At-Risk Regulars,29,2396.0,3.0
+TP01462,3,At-Risk Regulars,18,1794.0,23.0
+TP00810,3,At-Risk Regulars,20,5088.0,20.0
+TP01100,1,New & Low-Spend,9,1194.0,1.0
+TP02321,3,At-Risk Regulars,21,1392.0,11.0
+TP01129,1,New & Low-Spend,11,1794.0,4.0
+TP00629,1,New & Low-Spend,5,1796.0,13.0
+TP01860,3,At-Risk Regulars,18,2188.0,47.0
+TP00305,3,At-Risk Regulars,19,3588.0,21.0
+TP01316,3,At-Risk Regulars,29,1194.0,19.0
+TP01899,3,At-Risk Regulars,29,3485.0,19.0
+TP02282,1,New & Low-Spend,4,992.0,22.0
+TP01390,1,New & Low-Spend,4,897.0,35.0
+TP01854,1,New & Low-Spend,5,796.0,10.0
+TP01988,0,Loyal High-Value,37,2694.0,5.0
+TP01080,0,Loyal High-Value,46,5676.0,27.0
+TP01294,0,Loyal High-Value,37,2088.0,8.0
+TP02283,3,At-Risk Regulars,28,3485.0,2.0
+TP01531,0,Loyal High-Value,46,5382.0,22.0
+TP02239,3,At-Risk Regulars,25,1794.0,14.0
+TP00568,3,At-Risk Regulars,32,1794.0,23.0
+TP01527,0,Loyal High-Value,60,3730.0,9.0
+TP01234,0,Loyal High-Value,42,3282.0,3.0
+TP01866,0,Loyal High-Value,40,5382.0,13.0
+TP02275,3,At-Risk Regulars,26,3995.0,27.0
+TP01405,3,At-Risk Regulars,18,2694.0,4.0
+TP02364,0,Loyal High-Value,35,2988.0,16.0
+TP00623,3,At-Risk Regulars,27,4794.0,11.0
+TP01173,0,Loyal High-Value,39,6876.0,8.0
+TP01951,1,New & Low-Spend,10,1494.0,21.0
+TP01275,1,New & Low-Spend,11,1240.0,35.0
+TP01011,3,At-Risk Regulars,31,4182.0,3.0
+TP01377,1,New & Low-Spend,3,897.0,6.0
+TP00022,1,New & Low-Spend,3,1797.0,9.0
+TP01088,1,New & Low-Spend,8,2088.0,20.0
+TP01003,0,Loyal High-Value,47,2490.0,20.0
+TP01923,3,At-Risk Regulars,26,995.0,18.0
+TP01850,0,Loyal High-Value,48,1740.0,22.0
+TP00124,1,New & Low-Spend,6,2088.0,19.0
+TP02037,0,Loyal High-Value,37,4485.0,6.0
+TP00918,3,At-Risk Regulars,26,2088.0,15.0
+TP00955,2,Dormant / Lapsed,0,0.0,999.0
+TP00648,3,At-Risk Regulars,25,4182.0,17.0
+TP02084,1,New & Low-Spend,3,1494.0,2.0
+TP00656,1,New & Low-Spend,9,2245.0,7.0
+TP02039,1,New & Low-Spend,14,1194.0,27.0
+TP00015,3,At-Risk Regulars,15,1794.0,8.0
+TP00642,3,At-Risk Regulars,15,4995.0,34.0
+TP01924,0,Loyal High-Value,45,2995.0,17.0
+TP00067,3,At-Risk Regulars,20,4995.0,5.0
+TP00542,1,New & Low-Spend,6,1495.0,18.0
+TP00242,3,At-Risk Regulars,29,597.0,27.0
+TP01105,1,New & Low-Spend,12,995.0,39.0
+TP02381,0,Loyal High-Value,45,4485.0,2.0
+TP01496,0,Loyal High-Value,54,3485.0,6.0
+TP00619,3,At-Risk Regulars,31,2988.0,15.0
+TP01347,1,New & Low-Spend,6,1796.0,40.0
+TP00524,3,At-Risk Regulars,18,1740.0,24.0
+TP01238,0,Loyal High-Value,37,5088.0,11.0
+TP02267,1,New & Low-Spend,3,1044.0,6.0
+TP01033,0,Loyal High-Value,33,1488.0,27.0
+TP01624,1,New & Low-Spend,8,3196.0,3.0
+TP01627,3,At-Risk Regulars,17,1194.0,16.0
+TP00131,3,At-Risk Regulars,26,3594.0,23.0
+TP02251,3,At-Risk Regulars,14,2988.0,21.0
+TP00674,0,Loyal High-Value,34,1740.0,26.0
+TP00969,3,At-Risk Regulars,26,992.0,13.0
+TP02322,3,At-Risk Regulars,18,5994.0,25.0
+TP00831,1,New & Low-Spend,3,898.0,33.0
+TP01859,2,Dormant / Lapsed,0,0.0,999.0
+TP00299,1,New & Low-Spend,6,995.0,7.0
+TP00756,0,Loyal High-Value,34,3485.0,52.0
+TP00133,0,Loyal High-Value,50,5240.0,5.0
+TP00744,1,New & Low-Spend,4,3996.0,2.0
+TP00106,0,Loyal High-Value,33,6876.0,14.0
+TP00745,3,At-Risk Regulars,14,2490.0,13.0
+TP00213,1,New & Low-Spend,4,2396.0,21.0
+TP01957,0,Loyal High-Value,38,1188.0,18.0
+TP02220,0,Loyal High-Value,38,1796.0,48.0
+TP01015,3,At-Risk Regulars,16,3996.0,14.0
+TP01759,0,Loyal High-Value,32,2988.0,19.0
+TP00605,1,New & Low-Spend,6,1194.0,14.0
+TP01956,1,New & Low-Spend,4,1196.0,25.0
+TP01631,1,New & Low-Spend,10,4182.0,25.0
+TP01720,3,At-Risk Regulars,19,3594.0,13.0
+TP01164,0,Loyal High-Value,45,5088.0,21.0
+TP01914,3,At-Risk Regulars,28,3996.0,40.0
+TP01350,3,At-Risk Regulars,31,1392.0,30.0
+TP00667,1,New & Low-Spend,7,2245.0,53.0
+TP01760,3,At-Risk Regulars,23,2694.0,21.0
+TP02016,0,Loyal High-Value,34,3730.0,13.0
+TP02314,3,At-Risk Regulars,17,1495.0,25.0
+TP02367,0,Loyal High-Value,36,1740.0,45.0
+TP00166,3,At-Risk Regulars,17,4730.0,47.0
+TP01537,3,At-Risk Regulars,24,2988.0,16.0
+TP00128,3,At-Risk Regulars,26,2245.0,26.0
+TP01292,3,At-Risk Regulars,17,3240.0,23.0
+TP01639,0,Loyal High-Value,36,4485.0,12.0
+TP02052,0,Loyal High-Value,46,4730.0,19.0
+TP01587,0,Loyal High-Value,35,5382.0,17.0
+TP02342,0,Loyal High-Value,38,995.0,19.0
+TP01812,0,Loyal High-Value,46,4240.0,19.0
+TP02360,2,Dormant / Lapsed,0,0.0,999.0
+TP02300,0,Loyal High-Value,39,2735.0,15.0
+TP00600,1,New & Low-Spend,3,1494.0,12.0
+TP01656,0,Loyal High-Value,54,5676.0,20.0
+TP01485,1,New & Low-Spend,6,6288.0,3.0
+TP01553,1,New & Low-Spend,4,992.0,23.0
+TP01728,0,Loyal High-Value,34,3282.0,10.0
+TP02218,0,Loyal High-Value,38,1488.0,21.0
+TP00742,3,At-Risk Regulars,25,1347.0,4.0
+TP00210,1,New & Low-Spend,6,4794.0,14.0
+TP02081,3,At-Risk Regulars,28,1794.0,23.0
+TP00934,1,New & Low-Spend,4,1196.0,9.0
+TP00499,1,New & Low-Spend,4,1797.0,2.0
+TP01115,2,Dormant / Lapsed,0,0.0,999.0
+TP01643,1,New & Low-Spend,1,848.0,7.0
+TP01144,1,New & Low-Spend,4,796.0,10.0
+TP01619,1,New & Low-Spend,12,1740.0,12.0
+TP02193,3,At-Risk Regulars,17,2245.0,53.0
+TP00275,0,Loyal High-Value,38,1495.0,3.0
+TP00452,1,New & Low-Spend,10,2245.0,42.0
+TP00405,1,New & Low-Spend,4,996.0,8.0
+TP01695,1,New & Low-Spend,13,2490.0,6.0
+TP00289,0,Loyal High-Value,47,2245.0,43.0
+TP01708,3,At-Risk Regulars,31,1240.0,25.0
+TP00494,1,New & Low-Spend,7,796.0,8.0
+TP01293,3,At-Risk Regulars,27,3995.0,13.0
+TP00410,1,New & Low-Spend,13,796.0,1.0
+TP00837,3,At-Risk Regulars,16,2694.0,16.0
+TP01569,1,New & Low-Spend,5,1392.0,35.0
+TP02171,0,Loyal High-Value,40,2245.0,2.0
+TP00186,1,New & Low-Spend,5,1044.0,54.0
+TP00176,1,New & Low-Spend,6,1796.0,25.0
+TP02002,3,At-Risk Regulars,28,4182.0,12.0
+TP02230,3,At-Risk Regulars,27,1641.0,2.0
+TP01388,3,At-Risk Regulars,13,3392.0,13.0
+TP00071,2,Dormant / Lapsed,0,0.0,999.0
+TP01224,1,New & Low-Spend,3,1044.0,12.0
+TP00332,1,New & Low-Spend,5,1495.0,9.0
+TP01707,1,New & Low-Spend,3,744.0,15.0
+TP01823,0,Loyal High-Value,45,5382.0,18.0
+TP00143,0,Loyal High-Value,40,6582.0,4.0
+TP01137,3,At-Risk Regulars,28,3888.0,18.0
+TP00585,2,Dormant / Lapsed,0,0.0,999.0
+TP00688,0,Loyal High-Value,57,6582.0,24.0
+TP01155,3,At-Risk Regulars,18,1740.0,24.0
+TP02264,0,Loyal High-Value,35,6876.0,21.0
+TP00338,3,At-Risk Regulars,31,1488.0,8.0
+TP02289,1,New & Low-Spend,4,1044.0,15.0
+TP01447,0,Loyal High-Value,43,2245.0,8.0
+TP01153,0,Loyal High-Value,39,995.0,19.0
+TP02143,1,New & Low-Spend,13,1495.0,18.0
+TP01304,0,Loyal High-Value,36,1794.0,5.0
+TP00526,0,Loyal High-Value,43,4182.0,2.0
+TP01710,1,New & Low-Spend,6,1495.0,26.0
+TP00826,0,Loyal High-Value,47,995.0,19.0
+TP01544,3,At-Risk Regulars,25,6876.0,1.0
+TP01500,1,New & Low-Spend,2,898.0,14.0
+TP00643,1,New & Low-Spend,3,1044.0,10.0
+TP02076,0,Loyal High-Value,47,5382.0,17.0
+TP01682,1,New & Low-Spend,6,1392.0,27.0
+TP00238,3,At-Risk Regulars,16,1488.0,26.0
+TP02144,3,At-Risk Regulars,27,5088.0,17.0
+TP01691,1,New & Low-Spend,12,1794.0,14.0
+TP00047,0,Loyal High-Value,37,2995.0,10.0
+TP00139,1,New & Low-Spend,1,848.0,21.0
+TP01259,1,New & Low-Spend,6,2088.0,20.0
+TP02042,1,New & Low-Spend,6,3888.0,21.0
+TP00856,0,Loyal High-Value,50,4794.0,20.0
+TP02301,3,At-Risk Regulars,14,2490.0,1.0
+TP00660,2,Dormant / Lapsed,1,0.0,999.0
+TP00356,1,New & Low-Spend,5,4240.0,15.0
+TP01584,1,New & Low-Spend,9,2088.0,18.0
+TP01994,0,Loyal High-Value,32,4182.0,12.0
+TP00942,3,At-Risk Regulars,26,1495.0,22.0
+TP02388,0,Loyal High-Value,34,5730.0,7.0
+TP00076,1,New & Low-Spend,11,2694.0,24.0
+TP00011,1,New & Low-Spend,5,2245.0,25.0
+TP01852,0,Loyal High-Value,33,2490.0,48.0
+TP01450,1,New & Low-Spend,14,1992.0,16.0
+TP02266,3,At-Risk Regulars,17,2088.0,22.0
+TP00437,1,New & Low-Spend,1,648.0,14.0
+TP00043,3,At-Risk Regulars,22,1796.0,45.0
+TP01110,1,New & Low-Spend,13,2735.0,14.0
+TP00476,3,At-Risk Regulars,18,2988.0,11.0
+TP01403,1,New & Low-Spend,4,597.0,21.0
+TP02005,1,New & Low-Spend,6,1196.0,41.0
+TP01726,3,At-Risk Regulars,25,2245.0,23.0
+TP00630,2,Dormant / Lapsed,0,0.0,999.0
+TP00788,0,Loyal High-Value,33,3995.0,10.0
+TP01070,3,At-Risk Regulars,17,5382.0,6.0
+TP01432,0,Loyal High-Value,36,2788.0,11.0
+TP00417,0,Loyal High-Value,33,2490.0,44.0
+TP00370,1,New & Low-Spend,3,1696.0,20.0
+TP01016,3,At-Risk Regulars,18,2735.0,16.0
+TP00506,1,New & Low-Spend,1,498.0,10.0
+TP02368,0,Loyal High-Value,46,2995.0,10.0
+TP00087,2,Dormant / Lapsed,0,0.0,999.0
+TP00311,0,Loyal High-Value,35,2988.0,7.0
+TP01008,3,At-Risk Regulars,27,1094.0,40.0
+TP00006,3,At-Risk Regulars,32,597.0,44.0
+TP00885,3,At-Risk Regulars,30,1495.0,20.0
+TP01433,3,At-Risk Regulars,15,3282.0,15.0
+TP01263,0,Loyal High-Value,36,4240.0,5.0
+TP01636,1,New & Low-Spend,3,1048.0,29.0
+TP01543,3,At-Risk Regulars,28,2788.0,1.0
+TP01594,1,New & Low-Spend,8,995.0,11.0
+TP01535,0,Loyal High-Value,34,3995.0,24.0
+TP02013,0,Loyal High-Value,32,4485.0,10.0
+TP02328,0,Loyal High-Value,39,1240.0,2.0
+TP01499,1,New & Low-Spend,3,897.0,5.0
+TP02017,3,At-Risk Regulars,16,2694.0,23.0
+TP00773,1,New & Low-Spend,6,2694.0,24.0
+TP00706,1,New & Low-Spend,4,2397.0,5.0
+TP00322,3,At-Risk Regulars,12,6876.0,19.0
+TP01172,3,At-Risk Regulars,25,1740.0,18.0
+TP00533,0,Loyal High-Value,35,1794.0,16.0
+TP01524,3,At-Risk Regulars,25,2396.0,17.0
+TP00440,3,At-Risk Regulars,21,2592.0,34.0
+TP01467,1,New & Low-Spend,13,1495.0,55.0
+TP02086,0,Loyal High-Value,57,4388.0,3.0
+TP00357,3,At-Risk Regulars,14,6876.0,24.0
+TP00708,0,Loyal High-Value,39,3485.0,25.0
+TP00458,1,New & Low-Spend,11,4794.0,23.0
+TP01903,1,New & Low-Spend,5,1392.0,4.0
+TP01299,0,Loyal High-Value,40,995.0,24.0
+TP00282,3,At-Risk Regulars,31,6876.0,9.0
+TP00907,0,Loyal High-Value,39,2088.0,23.0
+TP01775,3,At-Risk Regulars,27,995.0,16.0
+TP01665,3,At-Risk Regulars,28,1194.0,1.0
+TP02254,0,Loyal High-Value,33,1794.0,8.0
+TP01078,1,New & Low-Spend,15,1196.0,9.0
+TP00583,1,New & Low-Spend,6,1240.0,22.0
+TP01317,0,Loyal High-Value,45,3996.0,45.0
+TP00738,1,New & Low-Spend,1,449.0,2.0
+TP01184,1,New & Low-Spend,15,1495.0,5.0
+TP02276,1,New & Low-Spend,6,2694.0,7.0
+TP00965,3,At-Risk Regulars,14,2694.0,14.0
+TP01674,1,New & Low-Spend,6,4192.0,54.0
+TP00528,1,New & Low-Spend,3,696.0,6.0
+TP00391,0,Loyal High-Value,37,992.0,12.0
+TP01672,0,Loyal High-Value,39,3594.0,4.0
+TP00554,0,Loyal High-Value,45,3240.0,19.0
+TP00997,1,New & Low-Spend,7,3282.0,4.0
+TP02325,0,Loyal High-Value,38,5730.0,2.0
+TP00118,3,At-Risk Regulars,25,5088.0,25.0
+TP00577,1,New & Low-Spend,6,995.0,15.0
+TP01441,1,New & Low-Spend,11,2988.0,14.0
+TP00611,0,Loyal High-Value,36,1495.0,31.0
+TP00388,3,At-Risk Regulars,21,1347.0,27.0
+TP00766,2,Dormant / Lapsed,1,0.0,999.0
+TP01835,3,At-Risk Regulars,22,2245.0,31.0
+TP01267,3,At-Risk Regulars,15,3282.0,6.0
+TP02355,3,At-Risk Regulars,30,2988.0,6.0
+TP01844,3,At-Risk Regulars,25,1740.0,49.0
+TP02098,0,Loyal High-Value,53,5382.0,4.0
+TP01827,1,New & Low-Spend,6,2694.0,12.0
+TP02349,0,Loyal High-Value,33,5676.0,0.0
+TP01559,3,At-Risk Regulars,28,2988.0,22.0
+TP01290,0,Loyal High-Value,39,6876.0,14.0
+TP00200,3,At-Risk Regulars,17,1495.0,18.0
+TP01384,3,At-Risk Regulars,22,3282.0,6.0
+TP00021,1,New & Low-Spend,5,1347.0,9.0
+TP00875,3,At-Risk Regulars,31,2694.0,27.0
+TP00898,0,Loyal High-Value,39,2995.0,7.0
+TP02209,1,New & Low-Spend,11,2735.0,25.0
+TP02292,1,New & Low-Spend,2,898.0,14.0
+TP01381,1,New & Low-Spend,8,3888.0,4.0
+TP00678,2,Dormant / Lapsed,0,0.0,999.0
+TP00241,1,New & Low-Spend,13,1992.0,41.0
+TP02252,1,New & Low-Spend,5,2245.0,12.0
+TP01395,3,At-Risk Regulars,31,1992.0,18.0
+TP00649,1,New & Low-Spend,12,3594.0,25.0
+TP01942,1,New & Low-Spend,3,598.0,17.0
+TP00341,1,New & Low-Spend,3,897.0,5.0
+TP01532,3,At-Risk Regulars,25,4240.0,6.0
+TP00545,0,Loyal High-Value,38,2245.0,17.0
+TP00235,0,Loyal High-Value,44,3282.0,0.0
+TP00853,0,Loyal High-Value,33,4995.0,33.0
+TP00038,1,New & Low-Spend,5,897.0,22.0
+TP00151,0,Loyal High-Value,59,2995.0,13.0
+TP00435,0,Loyal High-Value,44,3392.0,49.0
+TP00995,3,At-Risk Regulars,27,6876.0,7.0
+TP01287,0,Loyal High-Value,42,6876.0,0.0
+TP01712,0,Loyal High-Value,60,4485.0,22.0
+TP01722,0,Loyal High-Value,38,5485.0,6.0
+TP01270,1,New & Low-Spend,1,799.0,25.0
+TP00946,3,At-Risk Regulars,18,1488.0,11.0
+TP02396,3,At-Risk Regulars,26,2245.0,14.0
+TP00790,3,At-Risk Regulars,22,1240.0,8.0
+TP01638,1,New & Low-Spend,7,1794.0,18.0
+TP01670,3,At-Risk Regulars,27,1488.0,11.0
+TP00835,3,At-Risk Regulars,15,2490.0,11.0
+TP00208,3,At-Risk Regulars,20,3240.0,27.0
+TP01878,3,At-Risk Regulars,31,1740.0,11.0
+TP01881,2,Dormant / Lapsed,0,0.0,999.0
+TP00191,0,Loyal High-Value,33,1488.0,19.0
+TP00862,0,Loyal High-Value,39,2245.0,15.0
+TP01732,1,New & Low-Spend,5,2490.0,4.0
+TP01446,3,At-Risk Regulars,29,2490.0,8.0
+TP00227,3,At-Risk Regulars,25,3282.0,22.0
+TP02390,1,New & Low-Spend,12,1196.0,27.0
+TP01200,0,Loyal High-Value,54,3995.0,13.0
+TP00294,3,At-Risk Regulars,30,4794.0,6.0
+TP01841,1,New & Low-Spend,6,1794.0,20.0
+TP00111,0,Loyal High-Value,35,5676.0,25.0
+TP00948,0,Loyal High-Value,36,2188.0,47.0
+TP01367,0,Loyal High-Value,48,3282.0,14.0
+TP00769,1,New & Low-Spend,4,2592.0,15.0
+TP00865,3,At-Risk Regulars,28,1794.0,22.0
+TP00679,3,At-Risk Regulars,20,2694.0,7.0
+TP02010,3,At-Risk Regulars,27,1488.0,13.0
+TP00042,3,At-Risk Regulars,15,3594.0,14.0
+TP02181,3,At-Risk Regulars,28,4485.0,43.0
+TP01484,0,Loyal High-Value,41,2735.0,16.0
+TP01064,0,Loyal High-Value,53,2091.0,47.0
+TP01310,2,Dormant / Lapsed,0,0.0,999.0
+TP01361,0,Loyal High-Value,42,4794.0,18.0
+TP01459,0,Loyal High-Value,45,1347.0,22.0
+TP00231,1,New & Low-Spend,8,2088.0,13.0
+TP00120,0,Loyal High-Value,36,4240.0,33.0
+TP01999,3,At-Risk Regulars,18,2088.0,3.0
+TP02201,3,At-Risk Regulars,17,1794.0,8.0
+TP01443,1,New & Low-Spend,5,1392.0,14.0
+TP01742,3,At-Risk Regulars,23,4995.0,9.0
+TP00193,3,At-Risk Regulars,16,4240.0,22.0
+TP00962,3,At-Risk Regulars,25,1782.0,18.0
+TP00280,0,Loyal High-Value,33,2245.0,9.0
+TP01766,1,New & Low-Spend,1,599.0,24.0
+TP00675,1,New & Low-Spend,12,2988.0,11.0
+TP00300,3,At-Risk Regulars,27,2490.0,24.0
+TP00460,1,New & Low-Spend,6,1488.0,19.0
+TP01271,0,Loyal High-Value,53,6582.0,9.0
+TP00888,1,New & Low-Spend,3,597.0,21.0
+TP00194,1,New & Low-Spend,9,1794.0,6.0
+TP02397,0,Loyal High-Value,35,3594.0,6.0
+TP00485,3,At-Risk Regulars,24,2995.0,26.0
+TP01513,0,Loyal High-Value,58,4485.0,14.0
+TP00804,3,At-Risk Regulars,20,4730.0,10.0
+TP00529,1,New & Low-Spend,9,2088.0,19.0
+TP00306,0,Loyal High-Value,39,2088.0,4.0
+TP00834,1,New & Low-Spend,10,2396.0,68.0
+TP02246,2,Dormant / Lapsed,1,0.0,999.0
+TP01191,0,Loyal High-Value,38,1796.0,81.0
+TP01921,0,Loyal High-Value,33,5994.0,6.0
+TP01773,0,Loyal High-Value,60,3588.0,26.0
+TP00055,1,New & Low-Spend,2,348.0,52.0
+TP01326,3,At-Risk Regulars,17,1488.0,11.0
+TP01193,1,New & Low-Spend,2,1998.0,14.0
+TP02180,3,At-Risk Regulars,26,1495.0,21.0
+TP00465,3,At-Risk Regulars,18,5485.0,5.0
+TP00927,1,New & Low-Spend,6,3282.0,14.0
+TP01022,1,New & Low-Spend,4,1992.0,27.0
+TP02394,0,Loyal High-Value,41,6876.0,18.0
+TP00813,0,Loyal High-Value,39,2995.0,20.0
+TP01495,3,At-Risk Regulars,32,1794.0,7.0
+TP01678,1,New & Low-Spend,2,598.0,24.0
+TP01207,3,At-Risk Regulars,23,1740.0,1.0
+TP02116,3,At-Risk Regulars,17,2735.0,4.0
+TP01060,1,New & Low-Spend,6,995.0,15.0
+TP01774,0,Loyal High-Value,47,3240.0,3.0
+TP01037,3,At-Risk Regulars,14,2490.0,2.0
+TP00025,3,At-Risk Regulars,30,5088.0,19.0
+TP01272,3,At-Risk Regulars,26,2735.0,42.0
+TP02146,1,New & Low-Spend,7,2088.0,4.0
+TP00917,3,At-Risk Regulars,21,6876.0,12.0
+TP01641,1,New & Low-Spend,6,1740.0,10.0
+TP00013,3,At-Risk Regulars,15,2088.0,17.0
+TP00897,3,At-Risk Regulars,21,3784.0,37.0
+TP01905,0,Loyal High-Value,58,5240.0,20.0
+TP00097,1,New & Low-Spend,14,1782.0,9.0
+TP01166,0,Loyal High-Value,33,2592.0,18.0
+TP01108,0,Loyal High-Value,44,3196.0,18.0
+TP00002,1,New & Low-Spend,4,1796.0,18.0
+TP01132,3,At-Risk Regulars,15,1985.0,22.0
+TP00787,0,Loyal High-Value,34,796.0,10.0
+TP01539,0,Loyal High-Value,41,1194.0,23.0
+TP00004,0,Loyal High-Value,34,4794.0,26.0
+TP00618,0,Loyal High-Value,36,5382.0,22.0
+TP02131,1,New & Low-Spend,12,2984.0,38.0
+TP00601,1,New & Low-Spend,5,3240.0,8.0
+TP00520,3,At-Risk Regulars,31,5676.0,15.0
+TP02170,0,Loyal High-Value,39,2088.0,13.0
+TP00327,1,New & Low-Spend,14,1488.0,10.0
+TP01765,0,Loyal High-Value,34,4485.0,12.0
+TP00640,0,Loyal High-Value,49,4485.0,43.0
+TP01596,3,At-Risk Regulars,32,992.0,22.0
+TP02387,1,New & Low-Spend,6,2490.0,16.0
+TP01009,1,New & Low-Spend,4,1796.0,9.0
+TP00249,3,At-Risk Regulars,13,5994.0,10.0
+TP00140,1,New & Low-Spend,1,599.0,16.0
+TP01118,3,At-Risk Regulars,19,2088.0,7.0
+TP02021,0,Loyal High-Value,33,3282.0,20.0
+TP01746,1,New & Low-Spend,14,796.0,3.0
+TP01074,1,New & Low-Spend,6,1794.0,6.0
+TP01969,0,Loyal High-Value,40,2490.0,9.0
+TP01735,1,New & Low-Spend,9,2694.0,11.0
+TP01183,0,Loyal High-Value,34,1296.0,3.0
+TP00383,3,At-Risk Regulars,19,1488.0,21.0
+TP01062,3,At-Risk Regulars,16,6582.0,27.0
+TP00549,3,At-Risk Regulars,24,2188.0,23.0
+TP01029,3,At-Risk Regulars,32,1740.0,44.0
+TP00461,1,New & Low-Spend,9,2245.0,26.0
+TP02040,1,New & Low-Spend,3,1494.0,11.0
+TP00904,1,New & Low-Spend,2,648.0,10.0
+TP02165,3,At-Risk Regulars,15,5382.0,23.0
+TP01996,3,At-Risk Regulars,19,3240.0,15.0
+TP01135,3,At-Risk Regulars,30,2694.0,14.0
+TP00664,1,New & Low-Spend,4,992.0,9.0
+TP00475,0,Loyal High-Value,44,2694.0,17.0
+TP02280,0,Loyal High-Value,42,4794.0,15.0
+TP01048,3,At-Risk Regulars,18,1794.0,26.0
+TP01477,1,New & Low-Spend,11,1488.0,19.0
+TP00198,0,Loyal High-Value,36,3291.0,10.0
+TP02114,3,At-Risk Regulars,27,1796.0,4.0
+TP00483,1,New & Low-Spend,5,1796.0,7.0
+TP00080,3,At-Risk Regulars,30,4240.0,5.0
+TP01442,2,Dormant / Lapsed,0,0.0,999.0
+TP00362,0,Loyal High-Value,34,4240.0,5.0
+TP01374,3,At-Risk Regulars,17,3594.0,27.0
+TP01853,3,At-Risk Regulars,31,3995.0,16.0
+TP01408,0,Loyal High-Value,36,2088.0,10.0
+TP00755,3,At-Risk Regulars,18,1044.0,25.0
+TP00260,2,Dormant / Lapsed,0,0.0,999.0
+TP01975,0,Loyal High-Value,39,2988.0,20.0
+TP01141,0,Loyal High-Value,32,2995.0,21.0
+TP01072,0,Loyal High-Value,32,3730.0,5.0
+TP00990,0,Loyal High-Value,41,4794.0,7.0
+TP00017,3,At-Risk Regulars,31,2988.0,17.0
+TP00728,0,Loyal High-Value,34,995.0,6.0
+TP00450,2,Dormant / Lapsed,0,0.0,999.0
+TP00164,1,New & Low-Spend,3,1347.0,15.0
+TP01099,0,Loyal High-Value,55,5240.0,4.0
+TP01607,1,New & Low-Spend,6,3995.0,8.0
+TP00676,1,New & Low-Spend,3,1044.0,24.0
+TP01666,0,Loyal High-Value,59,5730.0,8.0
+TP01811,3,At-Risk Regulars,24,3995.0,10.0
+TP00718,3,At-Risk Regulars,15,2490.0,45.0
+TP02303,3,At-Risk Regulars,16,2188.0,38.0
+TP01509,3,At-Risk Regulars,27,1796.0,26.0
+TP01138,1,New & Low-Spend,15,1495.0,17.0
+TP00058,3,At-Risk Regulars,18,1797.0,27.0
+TP00975,0,Loyal High-Value,34,2694.0,19.0
+TP01667,3,At-Risk Regulars,27,1488.0,1.0
+TP00564,3,At-Risk Regulars,27,4182.0,8.0
+TP01382,3,At-Risk Regulars,24,2988.0,10.0
+TP00783,1,New & Low-Spend,5,1740.0,23.0
+TP00622,0,Loyal High-Value,40,3594.0,17.0
+TP00117,3,At-Risk Regulars,16,3485.0,23.0
+TP02106,0,Loyal High-Value,36,1794.0,5.0
+TP01676,2,Dormant / Lapsed,0,0.0,999.0
+TP00296,0,Loyal High-Value,48,2995.0,4.0
+TP02045,1,New & Low-Spend,4,2592.0,25.0
+TP00256,3,At-Risk Regulars,13,5676.0,8.0
+TP02309,3,At-Risk Regulars,20,2088.0,22.0
+TP01407,0,Loyal High-Value,41,6582.0,18.0
+TP01103,1,New & Low-Spend,16,1194.0,10.0
+TP01306,3,At-Risk Regulars,23,1794.0,14.0
+TP02019,1,New & Low-Spend,4,3196.0,3.0
+TP01967,0,Loyal High-Value,39,3888.0,23.0
+TP00861,3,At-Risk Regulars,22,1194.0,10.0
+TP01963,1,New & Low-Spend,1,599.0,10.0
+TP00144,0,Loyal High-Value,40,2988.0,3.0
+TP00418,1,New & Low-Spend,10,3588.0,15.0
+TP01084,3,At-Risk Regulars,18,1796.0,6.0
+TP00099,0,Loyal High-Value,60,4485.0,13.0
+TP00157,3,At-Risk Regulars,16,1740.0,16.0
+TP01333,3,At-Risk Regulars,25,995.0,33.0
+TP01042,1,New & Low-Spend,10,995.0,25.0
+TP01451,3,At-Risk Regulars,19,4182.0,18.0
+TP01833,1,New & Low-Spend,4,2396.0,7.0
+TP01444,1,New & Low-Spend,8,2694.0,27.0
+TP00497,1,New & Low-Spend,13,2988.0,8.0
+TP01940,0,Loyal High-Value,40,3888.0,15.0
+TP02206,1,New & Low-Spend,12,1240.0,6.0
+TP01356,3,At-Risk Regulars,21,6876.0,8.0
+TP01626,2,Dormant / Lapsed,0,0.0,999.0
+TP01482,0,Loyal High-Value,40,1488.0,10.0
+TP01284,1,New & Low-Spend,5,1347.0,19.0
+TP01113,0,Loyal High-Value,46,5994.0,3.0
+TP01068,1,New & Low-Spend,4,1392.0,15.0
+TP01426,1,New & Low-Spend,8,995.0,11.0
+TP01288,3,At-Risk Regulars,15,2592.0,18.0
+TP00673,3,At-Risk Regulars,19,4388.0,4.0
+TP01479,1,New & Low-Spend,9,2735.0,3.0
+TP02200,3,At-Risk Regulars,29,5088.0,9.0
+TP01937,3,At-Risk Regulars,22,1240.0,13.0
+TP00627,0,Loyal High-Value,33,2088.0,13.0
+TP01229,0,Loyal High-Value,39,3888.0,17.0
+TP00411,1,New & Low-Spend,2,848.0,6.0
+TP01372,1,New & Low-Spend,4,3196.0,11.0
+TP00729,1,New & Low-Spend,5,1495.0,16.0
+TP01993,1,New & Low-Spend,11,4182.0,5.0
+TP01473,0,Loyal High-Value,35,2988.0,7.0
+TP01690,3,At-Risk Regulars,15,5676.0,11.0
+TP02333,3,At-Risk Regulars,13,3594.0,14.0
+TP00331,0,Loyal High-Value,39,1794.0,15.0
+TP00419,0,Loyal High-Value,38,1796.0,20.0
+TP01620,1,New & Low-Spend,5,3392.0,26.0
+TP02159,3,At-Risk Regulars,18,1794.0,25.0
+TP01145,1,New & Low-Spend,11,4182.0,21.0
+TP02324,0,Loyal High-Value,41,4240.0,12.0
+TP00436,3,At-Risk Regulars,27,4240.0,8.0
+TP01254,3,At-Risk Regulars,17,2988.0,10.0
+TP00129,0,Loyal High-Value,40,2490.0,53.0
+TP01109,1,New & Low-Spend,6,1794.0,26.0
+TP00958,1,New & Low-Spend,4,1196.0,9.0
+TP01059,0,Loyal High-Value,38,796.0,20.0
+TP02104,0,Loyal High-Value,38,1194.0,5.0
+TP01768,3,At-Risk Regulars,21,1196.0,80.0
+TP00189,3,At-Risk Regulars,19,2088.0,21.0
+TP00334,3,At-Risk Regulars,18,1495.0,26.0
+TP01600,0,Loyal High-Value,33,1796.0,50.0
+TP01066,3,At-Risk Regulars,20,2088.0,6.0
+TP00366,3,At-Risk Regulars,12,5240.0,6.0
+TP01510,1,New & Low-Spend,6,2694.0,0.0
+TP01314,0,Loyal High-Value,53,6876.0,14.0
+TP01637,0,Loyal High-Value,45,4794.0,6.0
+TP00245,1,New & Low-Spend,4,1392.0,27.0
+TP00534,1,New & Low-Spend,6,1495.0,21.0
+TP01034,3,At-Risk Regulars,24,3485.0,14.0
+TP00209,3,At-Risk Regulars,17,1495.0,11.0
+TP01727,1,New & Low-Spend,5,1240.0,1.0
+TP00423,1,New & Low-Spend,12,1196.0,14.0
+TP02154,1,New & Low-Spend,5,2245.0,27.0
+TP02072,1,New & Low-Spend,4,3196.0,11.0
+TP01979,3,At-Risk Regulars,17,2245.0,5.0
+TP01651,3,At-Risk Regulars,25,2735.0,5.0
+TP00251,0,Loyal High-Value,56,5382.0,16.0
+TP01779,1,New & Low-Spend,3,1198.0,39.0
+TP01192,1,New & Low-Spend,5,2995.0,23.0
+TP00874,0,Loyal High-Value,32,3240.0,55.0
+TP01205,0,Loyal High-Value,44,3594.0,8.0
+TP01475,3,At-Risk Regulars,31,6288.0,26.0
+TP00427,0,Loyal High-Value,35,5676.0,5.0
+TP01197,0,Loyal High-Value,33,1488.0,2.0
+TP01741,1,New & Low-Spend,10,2694.0,3.0
+TP00098,3,At-Risk Regulars,15,3240.0,12.0
+TP02245,0,Loyal High-Value,37,2592.0,37.0
+TP00759,0,Loyal High-Value,46,3485.0,19.0
+TP01438,3,At-Risk Regulars,15,1794.0,11.0
+TP01150,1,New & Low-Spend,6,1196.0,22.0
+TP01024,3,At-Risk Regulars,21,2995.0,25.0
+TP01028,3,At-Risk Regulars,18,2490.0,10.0
+TP01836,3,At-Risk Regulars,22,2988.0,12.0
+TP00190,3,At-Risk Regulars,27,2088.0,13.0
+TP01410,1,New & Low-Spend,3,744.0,19.0
+TP01657,0,Loyal High-Value,34,3588.0,13.0
+TP00602,0,Loyal High-Value,32,4476.0,23.0
+TP00651,0,Loyal High-Value,38,1240.0,34.0
+TP01092,3,At-Risk Regulars,26,2245.0,16.0
+TP01212,1,New & Low-Spend,6,2995.0,20.0
+TP00682,3,At-Risk Regulars,28,2995.0,47.0
+TP01227,0,Loyal High-Value,33,2735.0,4.0
+TP01882,3,At-Risk Regulars,21,2490.0,20.0
+TP02323,1,New & Low-Spend,5,995.0,16.0
+TP00758,3,At-Risk Regulars,22,1495.0,13.0
+TP00893,3,At-Risk Regulars,24,5994.0,13.0
+TP00822,3,At-Risk Regulars,19,1196.0,10.0
+TP00008,3,At-Risk Regulars,28,4995.0,4.0
+TP01793,0,Loyal High-Value,36,4182.0,7.0
+TP00158,0,Loyal High-Value,45,3240.0,20.0
+TP00938,1,New & Low-Spend,3,398.0,51.0
+TP00293,3,At-Risk Regulars,18,2995.0,48.0
+TP01706,0,Loyal High-Value,48,3888.0,15.0
+TP00272,3,At-Risk Regulars,14,4240.0,46.0
+TP02273,3,At-Risk Regulars,27,3485.0,26.0
+TP02241,0,Loyal High-Value,46,5088.0,7.0
+TP00375,1,New & Low-Spend,4,1392.0,5.0
+TP00693,1,New & Low-Spend,1,1048.0,26.0
+TP02371,0,Loyal High-Value,55,6582.0,1.0
+TP00170,0,Loyal High-Value,38,1488.0,7.0
+TP00484,0,Loyal High-Value,35,3282.0,25.0
+TP00704,1,New & Low-Spend,4,1944.0,30.0
+TP02359,0,Loyal High-Value,34,5730.0,42.0
+TP00636,1,New & Low-Spend,6,2088.0,15.0
+TP01165,3,At-Risk Regulars,29,6582.0,12.0
+TP00637,1,New & Low-Spend,10,1794.0,5.0
+TP00915,0,Loyal High-Value,55,5485.0,26.0
+TP00724,1,New & Low-Spend,12,2188.0,61.0
+TP00355,3,At-Risk Regulars,24,2988.0,17.0
+TP01453,0,Loyal High-Value,38,2694.0,24.0
+TP00445,0,Loyal High-Value,60,5485.0,3.0
+TP00447,1,New & Low-Spend,1,999.0,23.0
+TP01360,3,At-Risk Regulars,15,3594.0,10.0
+TP01613,0,Loyal High-Value,44,2245.0,13.0
+TP00229,0,Loyal High-Value,35,5088.0,18.0
+TP01839,1,New & Low-Spend,5,897.0,16.0
+TP00225,3,At-Risk Regulars,24,3240.0,10.0
+TP01044,3,At-Risk Regulars,20,5382.0,3.0
+TP01687,3,At-Risk Regulars,18,2988.0,8.0
+TP00558,0,Loyal High-Value,57,3888.0,26.0
+TP02057,1,New & Low-Spend,6,1194.0,27.0
+TP01855,0,Loyal High-Value,36,3888.0,17.0
+TP00148,0,Loyal High-Value,37,3594.0,22.0
+TP01368,1,New & Low-Spend,5,2592.0,19.0
+TP00206,1,New & Low-Spend,5,1196.0,4.0
+TP02121,3,At-Risk Regulars,22,992.0,25.0
+TP00795,3,At-Risk Regulars,16,2995.0,11.0
+TP02385,1,New & Low-Spend,6,2382.0,5.0
+TP01564,3,At-Risk Regulars,27,4485.0,16.0
+TP00616,1,New & Low-Spend,5,2396.0,48.0
+TP01807,1,New & Low-Spend,11,4182.0,22.0
+TP02380,3,At-Risk Regulars,20,1347.0,44.0
+TP00819,1,New & Low-Spend,6,1196.0,40.0
+TP00981,3,At-Risk Regulars,16,3240.0,16.0
+TP00574,3,At-Risk Regulars,31,3888.0,4.0
+TP02046,3,At-Risk Regulars,15,2245.0,20.0
+TP02330,1,New & Low-Spend,1,348.0,16.0
+TP01865,3,At-Risk Regulars,15,4794.0,5.0
+TP01439,3,At-Risk Regulars,26,6876.0,10.0
+TP00940,3,At-Risk Regulars,24,1794.0,12.0
+TP02395,0,Loyal High-Value,32,6582.0,6.0
+TP00548,3,At-Risk Regulars,25,2088.0,21.0
+TP02306,3,At-Risk Regulars,25,5730.0,33.0
+TP00283,0,Loyal High-Value,47,6876.0,18.0
+TP01000,1,New & Low-Spend,6,2988.0,6.0
+TP01149,3,At-Risk Regulars,28,3995.0,3.0
+TP00162,1,New & Low-Spend,2,449.0,19.0
+TP02096,3,At-Risk Regulars,25,5730.0,6.0
+TP00325,3,At-Risk Regulars,19,5994.0,27.0
+TP01497,0,Loyal High-Value,47,3282.0,16.0
+TP00802,0,Loyal High-Value,37,1488.0,11.0
+TP01215,3,At-Risk Regulars,28,2988.0,4.0
+TP00291,1,New & Low-Spend,8,2735.0,27.0
+TP00521,0,Loyal High-Value,38,1740.0,18.0
+TP00053,1,New & Low-Spend,7,1794.0,23.0
+TP01425,1,New & Low-Spend,4,1992.0,26.0
+TP00174,1,New & Low-Spend,6,2088.0,13.0
+TP01492,1,New & Low-Spend,6,3995.0,42.0
+TP00160,1,New & Low-Spend,6,2382.0,4.0
+TP01534,3,At-Risk Regulars,13,4485.0,25.0
+TP02030,3,At-Risk Regulars,31,6582.0,4.0
+TP01694,3,At-Risk Regulars,30,2088.0,21.0
+TP01178,1,New & Low-Spend,1,498.0,15.0
+TP00052,1,New & Low-Spend,9,1240.0,8.0
+TP01126,0,Loyal High-Value,58,5240.0,7.0
+TP01889,3,At-Risk Regulars,15,2397.0,10.0
+TP01563,1,New & Low-Spend,4,1992.0,16.0
+TP01781,3,At-Risk Regulars,28,5088.0,19.0
+TP01283,1,New & Low-Spend,3,1347.0,9.0
+TP02315,0,Loyal High-Value,35,1194.0,22.0
+TP01876,3,At-Risk Regulars,24,3392.0,6.0
+TP00544,3,At-Risk Regulars,19,5730.0,27.0
+TP02311,3,At-Risk Regulars,26,2694.0,14.0
+TP02134,0,Loyal High-Value,56,6876.0,7.0
+TP02064,0,Loyal High-Value,34,5994.0,7.0
+TP01262,3,At-Risk Regulars,24,1740.0,19.0
+TP00827,3,At-Risk Regulars,25,2396.0,73.0
+TP01448,0,Loyal High-Value,39,2245.0,12.0
+TP01278,0,Loyal High-Value,33,2988.0,27.0
+TP01576,0,Loyal High-Value,37,4485.0,19.0
+TP02327,1,New & Low-Spend,6,2694.0,21.0
+TP00538,1,New & Low-Spend,11,1194.0,25.0
+TP02103,1,New & Low-Spend,12,3282.0,13.0
+TP01740,3,At-Risk Regulars,17,4182.0,20.0
+TP01738,3,At-Risk Regulars,19,2694.0,11.0
+TP01396,1,New & Low-Spend,10,2490.0,5.0
+TP01785,3,At-Risk Regulars,21,1797.0,61.0
+TP01648,3,At-Risk Regulars,14,5994.0,16.0
+TP00734,0,Loyal High-Value,43,2490.0,7.0
+TP01387,0,Loyal High-Value,34,995.0,10.0
+TP02340,1,New & Low-Spend,2,1598.0,8.0
+TP01476,3,At-Risk Regulars,24,6288.0,6.0
+TP00400,1,New & Low-Spend,12,3240.0,27.0
+TP01555,1,New & Low-Spend,3,1347.0,21.0
+TP01705,3,At-Risk Regulars,18,3996.0,25.0
+TP02269,0,Loyal High-Value,38,995.0,4.0
+TP02249,1,New & Low-Spend,3,744.0,16.0
+TP01413,3,At-Risk Regulars,23,3282.0,4.0
+TP00365,1,New & Low-Spend,7,3485.0,27.0
+TP00220,3,At-Risk Regulars,22,6876.0,27.0
+TP01312,3,At-Risk Regulars,30,2995.0,39.0
+TP00950,3,At-Risk Regulars,17,3594.0,24.0
+TP00001,3,At-Risk Regulars,20,1194.0,23.0
+TP02031,3,At-Risk Regulars,15,2490.0,22.0
+TP00803,2,Dormant / Lapsed,0,0.0,999.0
+TP01411,2,Dormant / Lapsed,0,0.0,999.0
+TP01842,3,At-Risk Regulars,32,1796.0,25.0
+TP00793,3,At-Risk Regulars,20,1194.0,17.0
+TP01664,0,Loyal High-Value,48,2984.0,36.0
+TP01523,1,New & Low-Spend,6,995.0,20.0
+TP02339,1,New & Low-Spend,6,1992.0,15.0
+TP00269,2,Dormant / Lapsed,1,0.0,999.0
+TP01533,3,At-Risk Regulars,17,1985.0,27.0
+TP02176,1,New & Low-Spend,1,648.0,11.0
+TP00395,2,Dormant / Lapsed,0,0.0,999.0
+TP02329,0,Loyal High-Value,40,1796.0,41.0
+TP02137,0,Loyal High-Value,48,2396.0,34.0
+TP02130,0,Loyal High-Value,45,5088.0,11.0
+TP00921,2,Dormant / Lapsed,0,0.0,999.0
+TP00349,1,New & Low-Spend,7,3282.0,21.0
+TP02375,3,At-Risk Regulars,14,2735.0,18.0
+TP00695,3,At-Risk Regulars,18,2694.0,23.0
+TP00244,0,Loyal High-Value,38,1794.0,11.0
+TP01320,1,New & Low-Spend,10,1992.0,27.0
+TP01891,3,At-Risk Regulars,24,1240.0,18.0
+TP02093,3,At-Risk Regulars,22,4182.0,18.0
+TP01280,3,At-Risk Regulars,28,1796.0,7.0
+TP02053,0,Loyal High-Value,47,3996.0,32.0
+TP00416,0,Loyal High-Value,32,3282.0,17.0
+TP00994,1,New & Low-Spend,2,848.0,53.0
+TP02006,3,At-Risk Regulars,27,1488.0,3.0
+TP00536,0,Loyal High-Value,48,5994.0,18.0
+TP01599,3,At-Risk Regulars,15,2694.0,19.0
+TP01714,0,Loyal High-Value,60,4794.0,12.0
+TP01683,3,At-Risk Regulars,17,1495.0,48.0
+TP01202,1,New & Low-Spend,5,4240.0,10.0
+TP02135,3,At-Risk Regulars,29,1740.0,10.0
+TP00474,3,At-Risk Regulars,15,4182.0,13.0
+TP01371,0,Loyal High-Value,47,3282.0,9.0
+TP00046,0,Loyal High-Value,40,2238.0,4.0
+TP01341,0,Loyal High-Value,34,5994.0,10.0
+TP01051,3,At-Risk Regulars,18,1740.0,15.0
+TP01799,0,Loyal High-Value,44,2735.0,4.0
+TP00041,0,Loyal High-Value,58,3594.0,3.0
+TP02277,1,New & Low-Spend,3,1198.0,24.0
+TP00420,3,At-Risk Regulars,21,4476.0,8.0
+TP00884,0,Loyal High-Value,45,3240.0,9.0
+TP01872,3,At-Risk Regulars,24,2988.0,18.0
+TP02179,0,Loyal High-Value,41,5088.0,13.0
+TP00567,0,Loyal High-Value,40,2694.0,23.0
+TP00914,3,At-Risk Regulars,27,1944.0,66.0
+TP02190,0,Loyal High-Value,41,6876.0,3.0
+TP01692,3,At-Risk Regulars,19,1495.0,42.0
+TP00780,1,New & Low-Spend,1,248.0,19.0
+TP01519,3,At-Risk Regulars,19,2988.0,23.0
+TP01365,1,New & Low-Spend,7,1488.0,13.0
+TP01908,1,New & Low-Spend,5,1044.0,4.0
+TP00896,0,Loyal High-Value,38,3240.0,9.0
+TP02127,1,New & Low-Spend,5,744.0,49.0
+TP01385,3,At-Risk Regulars,22,3588.0,10.0
+TP01744,3,At-Risk Regulars,20,1196.0,21.0
+TP01556,0,Loyal High-Value,40,2490.0,1.0
+TP00932,1,New & Low-Spend,1,348.0,13.0
+TP00385,3,At-Risk Regulars,24,796.0,8.0
+TP02305,0,Loyal High-Value,33,1740.0,11.0
+TP00036,3,At-Risk Regulars,25,3240.0,16.0
+TP01972,3,At-Risk Regulars,30,1194.0,26.0
+TP00906,3,At-Risk Regulars,22,1740.0,8.0
+TP00313,0,Loyal High-Value,45,2245.0,8.0
+TP01470,3,At-Risk Regulars,22,4240.0,17.0
+TP01647,1,New & Low-Spend,2,999.0,33.0
+TP02376,1,New & Low-Spend,3,1494.0,4.0
+TP00808,3,At-Risk Regulars,30,1240.0,17.0
+TP00003,0,Loyal High-Value,41,3588.0,24.0
+TP01777,3,At-Risk Regulars,32,796.0,4.0
+TP00976,3,At-Risk Regulars,21,1194.0,8.0
+TP00384,3,At-Risk Regulars,18,995.0,5.0
+TP00454,3,At-Risk Regulars,26,3730.0,26.0
+TP01136,1,New & Low-Spend,4,1796.0,23.0
+TP00552,0,Loyal High-Value,50,6876.0,19.0
+TP01907,3,At-Risk Regulars,29,5088.0,3.0
+TP02195,0,Loyal High-Value,35,4485.0,2.0
+TP00974,0,Loyal High-Value,47,1240.0,12.0
+TP01322,0,Loyal High-Value,42,2694.0,16.0
+TP00983,1,New & Low-Spend,2,696.0,26.0
+TP00887,1,New & Low-Spend,2,898.0,15.0
+TP01255,1,New & Low-Spend,14,1240.0,19.0
+TP00406,1,New & Low-Spend,10,2988.0,24.0
+TP01398,3,At-Risk Regulars,26,1740.0,4.0
+TP01625,1,New & Low-Spend,7,2988.0,24.0
+TP00641,3,At-Risk Regulars,31,1488.0,17.0
+TP00855,3,At-Risk Regulars,26,5240.0,25.0
+TP02219,3,At-Risk Regulars,29,6876.0,20.0
+TP00195,2,Dormant / Lapsed,0,0.0,999.0
+TP01043,0,Loyal High-Value,44,3282.0,15.0
+TP01644,2,Dormant / Lapsed,0,0.0,999.0
+TP00957,0,Loyal High-Value,52,4584.0,5.0
+TP01572,0,Loyal High-Value,34,2735.0,50.0
+TP00547,3,At-Risk Regulars,20,5485.0,2.0
+TP00347,3,At-Risk Regulars,26,995.0,12.0
+TP00843,1,New & Low-Spend,8,2988.0,26.0
+TP00217,3,At-Risk Regulars,26,2988.0,21.0
+TP02186,3,At-Risk Regulars,30,1392.0,5.0
+TP01481,1,New & Low-Spend,5,3995.0,27.0
+TP00169,3,At-Risk Regulars,29,2694.0,24.0
+TP00719,3,At-Risk Regulars,23,5730.0,4.0
+TP00130,1,New & Low-Spend,7,2088.0,3.0
+TP00743,1,New & Low-Spend,15,1495.0,49.0
+TP02158,0,Loyal High-Value,59,4476.0,17.0
+TP02107,3,At-Risk Regulars,18,2735.0,27.0
+TP02125,0,Loyal High-Value,43,3485.0,19.0
+TP00961,3,At-Risk Regulars,30,1194.0,20.0
+TP02217,1,New & Low-Spend,6,2988.0,8.0
+TP00954,0,Loyal High-Value,34,3485.0,44.0
+TP01987,3,At-Risk Regulars,26,4182.0,9.0
+TP01120,3,At-Risk Regulars,31,2088.0,19.0
+TP02071,3,At-Risk Regulars,18,2188.0,9.0
+TP02278,3,At-Risk Regulars,27,1495.0,13.0
+TP00730,3,At-Risk Regulars,28,1194.0,18.0
+TP00703,0,Loyal High-Value,36,3282.0,18.0
+TP00266,3,At-Risk Regulars,20,995.0,17.0
+TP01111,3,At-Risk Regulars,20,1796.0,10.0
+TP01128,0,Loyal High-Value,37,1992.0,22.0
+TP00222,1,New & Low-Spend,5,4192.0,16.0
+TP00768,0,Loyal High-Value,43,5382.0,14.0
+TP02063,0,Loyal High-Value,39,4182.0,19.0
+TP01770,0,Loyal High-Value,58,5240.0,24.0
+TP00288,3,At-Risk Regulars,27,2694.0,9.0
+TP00035,3,At-Risk Regulars,25,3282.0,8.0
+TP00886,3,At-Risk Regulars,28,1794.0,19.0
+TP00030,2,Dormant / Lapsed,0,0.0,999.0
+TP01734,1,New & Low-Spend,6,3888.0,21.0
+TP01055,3,At-Risk Regulars,24,4388.0,6.0
+TP00202,0,Loyal High-Value,39,5088.0,4.0
+TP01480,1,New & Low-Spend,2,1198.0,25.0
+TP02168,1,New & Low-Spend,6,5088.0,24.0
+TP02353,3,At-Risk Regulars,21,3485.0,40.0
+TP01709,3,At-Risk Regulars,18,2188.0,11.0
+TP00034,1,New & Low-Spend,8,5382.0,26.0
+TP00234,3,At-Risk Regulars,23,2988.0,3.0
+TP01867,3,At-Risk Regulars,22,2490.0,9.0
+TP00530,3,At-Risk Regulars,27,1641.0,70.0
+TP01324,3,At-Risk Regulars,20,5676.0,5.0
+TP00344,3,At-Risk Regulars,24,1240.0,45.0
+TP01449,1,New & Low-Spend,12,995.0,6.0
+TP01814,0,Loyal High-Value,35,5382.0,25.0
+TP00343,1,New & Low-Spend,9,2088.0,25.0
+TP00556,0,Loyal High-Value,48,1044.0,3.0
+TP01612,0,Loyal High-Value,48,2382.0,11.0
+TP00451,1,New & Low-Spend,11,995.0,17.0
+TP00892,1,New & Low-Spend,4,3392.0,7.0
+TP01547,0,Loyal High-Value,45,2735.0,23.0
+TP02222,3,At-Risk Regulars,15,2988.0,2.0
+TP01573,1,New & Low-Spend,6,3594.0,15.0
+TP02224,0,Loyal High-Value,46,2592.0,33.0
+TP00399,3,At-Risk Regulars,28,2995.0,48.0
+TP02260,1,New & Low-Spend,5,1495.0,2.0
+TP01256,0,Loyal High-Value,34,2988.0,7.0
+TP01591,1,New & Low-Spend,4,897.0,45.0
+TP01420,1,New & Low-Spend,3,999.0,9.0
+TP02175,0,Loyal High-Value,35,3240.0,13.0
+TP00119,1,New & Low-Spend,13,1044.0,62.0
+TP01704,3,At-Risk Regulars,14,6582.0,7.0
+TP00077,0,Loyal High-Value,37,2245.0,4.0
+TP00880,1,New & Low-Spend,11,1794.0,7.0
+TP00818,3,At-Risk Regulars,30,1495.0,51.0
+TP02358,0,Loyal High-Value,33,2988.0,12.0
+TP00980,0,Loyal High-Value,46,2245.0,9.0
+TP01655,0,Loyal High-Value,35,2088.0,16.0
+TP00442,0,Loyal High-Value,56,2245.0,1.0
+TP00821,0,Loyal High-Value,40,1495.0,2.0
+TP00933,3,At-Risk Regulars,18,2694.0,2.0
+TP00979,3,At-Risk Regulars,21,1240.0,8.0
+TP00258,0,Loyal High-Value,42,3485.0,4.0
+TP00900,3,At-Risk Regulars,18,2245.0,22.0
+TP00665,3,At-Risk Regulars,15,2988.0,4.0
+TP01226,1,New & Low-Spend,6,1495.0,22.0
+TP01822,1,New & Low-Spend,12,796.0,12.0
+TP01393,3,At-Risk Regulars,19,2694.0,8.0
+TP02050,3,At-Risk Regulars,23,5676.0,15.0
+TP00737,0,Loyal High-Value,42,2694.0,2.0
+TP01031,0,Loyal High-Value,39,2694.0,3.0
+TP00409,1,New & Low-Spend,6,3594.0,16.0
+TP01790,3,At-Risk Regulars,31,1740.0,10.0
+TP02279,3,At-Risk Regulars,18,4182.0,4.0
+TP01978,0,Loyal High-Value,32,5088.0,16.0
+TP00221,1,New & Low-Spend,6,2088.0,8.0
+TP01688,3,At-Risk Regulars,28,1740.0,10.0
+TP00386,3,At-Risk Regulars,22,2694.0,24.0
+TP00303,1,New & Low-Spend,3,1347.0,26.0
+TP01468,0,Loyal High-Value,40,3888.0,14.0
+TP01589,1,New & Low-Spend,5,4240.0,3.0
+TP00032,3,At-Risk Regulars,16,3594.0,8.0
+TP00466,1,New & Low-Spend,7,3282.0,19.0
+TP00575,0,Loyal High-Value,40,4240.0,47.0
+TP00376,3,At-Risk Regulars,22,2088.0,8.0
+TP02077,3,At-Risk Regulars,29,2984.0,22.0
+TP01319,0,Loyal High-Value,36,2592.0,80.0
+TP00765,0,Loyal High-Value,36,1392.0,11.0
+TP00784,1,New & Low-Spend,6,2694.0,5.0
+TP01012,0,Loyal High-Value,38,4240.0,22.0
+TP02268,1,New & Low-Spend,2,348.0,34.0
+TP00268,1,New & Low-Spend,7,897.0,23.0
+TP00838,0,Loyal High-Value,36,1488.0,24.0
+TP00949,0,Loyal High-Value,43,2245.0,32.0
+TP01582,0,Loyal High-Value,42,4584.0,15.0
+TP01336,0,Loyal High-Value,46,2245.0,1.0
+TP02139,0,Loyal High-Value,45,2988.0,14.0
+TP02379,1,New & Low-Spend,4,1944.0,9.0
+TP02082,3,At-Risk Regulars,29,2490.0,27.0
+TP01186,1,New & Low-Spend,6,3485.0,49.0
+TP00116,3,At-Risk Regulars,31,2088.0,3.0
+TP00342,0,Loyal High-Value,39,1194.0,19.0
+TP00324,0,Loyal High-Value,44,1495.0,23.0
+TP01605,0,Loyal High-Value,42,5382.0,8.0
+TP00422,3,At-Risk Regulars,21,1794.0,16.0
+TP01858,1,New & Low-Spend,9,2988.0,6.0
+TP02092,3,At-Risk Regulars,12,5088.0,27.0
+TP00114,0,Loyal High-Value,34,2694.0,25.0
+TP01792,0,Loyal High-Value,59,4485.0,23.0
+TP00404,3,At-Risk Regulars,28,3196.0,19.0
+TP01030,0,Loyal High-Value,43,3392.0,20.0
+TP01913,0,Loyal High-Value,45,4730.0,26.0
+TP02163,3,At-Risk Regulars,23,2245.0,50.0
+TP01825,0,Loyal High-Value,33,2088.0,14.0
+TP01243,1,New & Low-Spend,3,897.0,6.0
+TP01345,3,At-Risk Regulars,27,3485.0,27.0
+TP01057,0,Loyal High-Value,45,6582.0,14.0
+TP02228,3,At-Risk Regulars,22,5485.0,33.0
+TP01801,3,At-Risk Regulars,20,1794.0,6.0
+TP00806,1,New & Low-Spend,2,1296.0,7.0
+TP01196,0,Loyal High-Value,54,4794.0,19.0
+TP01561,1,New & Low-Spend,4,2592.0,3.0
+TP00840,3,At-Risk Regulars,29,1240.0,23.0
+TP01437,1,New & Low-Spend,7,1740.0,35.0
+TP02210,3,At-Risk Regulars,20,3240.0,2.0
+TP01457,1,New & Low-Spend,14,995.0,13.0
+TP01236,0,Loyal High-Value,47,4794.0,14.0
+TP02293,0,Loyal High-Value,32,3594.0,24.0
+TP01046,1,New & Low-Spend,5,1740.0,10.0
+TP00358,3,At-Risk Regulars,15,1794.0,23.0
+TP01071,3,At-Risk Regulars,23,2245.0,3.0
+TP01915,2,Dormant / Lapsed,0,0.0,999.0
+TP01152,1,New & Low-Spend,3,897.0,5.0
+TP01125,3,At-Risk Regulars,19,1944.0,5.0
+TP02049,0,Loyal High-Value,41,3594.0,24.0
+TP00671,0,Loyal High-Value,42,3888.0,12.0
+TP00775,0,Loyal High-Value,47,4485.0,6.0
+TP01399,3,At-Risk Regulars,15,4485.0,27.0
+TP02178,3,At-Risk Regulars,23,2088.0,19.0
+TP00543,3,At-Risk Regulars,27,1788.0,9.0
+TP00970,0,Loyal High-Value,39,1188.0,5.0
+TP01213,3,At-Risk Regulars,22,2088.0,22.0
+TP00847,1,New & Low-Spend,6,1240.0,21.0
+TP00109,3,At-Risk Regulars,22,1240.0,0.0
+TP01816,3,At-Risk Regulars,18,1488.0,4.0
+TP00561,3,At-Risk Regulars,18,2735.0,17.0
+TP00240,0,Loyal High-Value,42,995.0,46.0
+TP00333,0,Loyal High-Value,39,5676.0,7.0
+TP00926,3,At-Risk Regulars,23,995.0,18.0
+TP00563,0,Loyal High-Value,49,2544.0,8.0
+TP01662,3,At-Risk Regulars,15,2592.0,51.0
+TP01017,1,New & Low-Spend,6,2088.0,12.0
+TP01121,3,At-Risk Regulars,12,5088.0,24.0
+TP00065,3,At-Risk Regulars,22,3282.0,13.0
+TP00500,1,New & Low-Spend,3,897.0,15.0
+TP00392,1,New & Low-Spend,6,2490.0,20.0
+TP00326,1,New & Low-Spend,7,898.0,80.0
+TP02078,0,Loyal High-Value,51,4476.0,9.0
+TP02281,3,At-Risk Regulars,22,2788.0,65.0
+TP00541,0,Loyal High-Value,45,4485.0,5.0
+TP01478,3,At-Risk Regulars,20,1240.0,17.0
+TP02257,1,New & Low-Spend,1,498.0,1.0
+TP02233,3,At-Risk Regulars,29,1495.0,10.0
+TP01926,1,New & Low-Spend,1,449.0,1.0
+TP00146,1,New & Low-Spend,3,1797.0,22.0
+TP00061,2,Dormant / Lapsed,0,0.0,999.0
+TP02105,3,At-Risk Regulars,30,2490.0,27.0
+TP00491,1,New & Low-Spend,5,1196.0,23.0
+TP01925,1,New & Low-Spend,11,2245.0,27.0
+TP02065,0,Loyal High-Value,39,1794.0,12.0
+TP01401,0,Loyal High-Value,41,4485.0,21.0
+TP02284,0,Loyal High-Value,57,4794.0,19.0
+TP02157,3,At-Risk Regulars,24,5240.0,18.0
+TP00230,3,At-Risk Regulars,18,1740.0,5.0
+TP00468,1,New & Low-Spend,3,897.0,22.0
+TP01247,0,Loyal High-Value,38,1488.0,8.0
+TP01739,0,Loyal High-Value,42,3888.0,24.0
+TP01245,3,At-Risk Regulars,29,2988.0,24.0
+TP01747,0,Loyal High-Value,36,1588.0,43.0
+TP02164,0,Loyal High-Value,33,1794.0,17.0
+TP02034,1,New & Low-Spend,7,5088.0,25.0
+TP00519,0,Loyal High-Value,34,2088.0,10.0
+TP01169,3,At-Risk Regulars,30,3888.0,8.0
+TP01896,3,At-Risk Regulars,20,6876.0,12.0
+TP01552,3,At-Risk Regulars,25,6582.0,18.0
+TP00271,0,Loyal High-Value,39,5382.0,14.0
+TP01892,1,New & Low-Spend,9,1485.0,12.0
+TP00352,3,At-Risk Regulars,24,3485.0,17.0
+TP00741,3,At-Risk Regulars,27,1488.0,16.0
+TP02341,3,At-Risk Regulars,16,2088.0,27.0
+TP01073,0,Loyal High-Value,40,4995.0,38.0
+TP01038,0,Loyal High-Value,37,1196.0,17.0
+TP00985,0,Loyal High-Value,43,3485.0,55.0
+TP00141,0,Loyal High-Value,33,1392.0,13.0
+TP00864,1,New & Low-Spend,3,1044.0,9.0
+TP00670,0,Loyal High-Value,34,2088.0,10.0
+TP00689,3,At-Risk Regulars,24,2995.0,3.0
+TP01813,1,New & Low-Spend,6,2490.0,27.0
+TP01935,0,Loyal High-Value,45,3995.0,25.0
+TP00668,1,New & Low-Spend,8,2735.0,13.0
+TP01352,3,At-Risk Regulars,30,2245.0,27.0
+TP00463,0,Loyal High-Value,37,6582.0,16.0
+TP00628,0,Loyal High-Value,35,5676.0,8.0
+TP00248,0,Loyal High-Value,34,995.0,8.0
+TP00571,1,New & Low-Spend,12,1794.0,14.0
+TP01640,3,At-Risk Regulars,32,995.0,12.0
+TP00298,3,At-Risk Regulars,19,3282.0,1.0
+TP00700,0,Loyal High-Value,33,2245.0,9.0
+TP02085,0,Loyal High-Value,35,1488.0,23.0
+TP00555,1,New & Low-Spend,11,995.0,8.0
+TP01609,1,New & Low-Spend,14,1196.0,7.0
+TP00546,0,Loyal High-Value,42,2694.0,26.0
+TP02365,1,New & Low-Spend,4,1992.0,12.0
+TP00010,3,At-Risk Regulars,26,2490.0,15.0
+TP00078,3,At-Risk Regulars,14,2694.0,9.0
+TP00108,2,Dormant / Lapsed,0,0.0,999.0
+TP00432,0,Loyal High-Value,47,3995.0,13.0
+TP00044,0,Loyal High-Value,45,6876.0,19.0
+TP01502,3,At-Risk Regulars,23,2490.0,40.0
+TP00895,1,New & Low-Spend,9,4794.0,5.0
+TP00281,0,Loyal High-Value,38,1794.0,25.0
+TP00687,1,New & Low-Spend,6,2490.0,32.0
+TP01252,3,At-Risk Regulars,21,4182.0,27.0
+TP01986,0,Loyal High-Value,47,1992.0,25.0
+TP01702,3,At-Risk Regulars,18,6582.0,17.0
+TP01916,3,At-Risk Regulars,30,2088.0,11.0
+TP00145,2,Dormant / Lapsed,0,0.0,999.0
+TP01645,1,New & Low-Spend,4,1196.0,16.0
+TP02126,0,Loyal High-Value,40,1740.0,5.0
+TP01159,0,Loyal High-Value,44,1494.0,106.0
+TP01093,3,At-Risk Regulars,22,3888.0,15.0
+TP02184,1,New & Low-Spend,1,848.0,24.0
+TP01715,3,At-Risk Regulars,24,3996.0,20.0
+TP00863,0,Loyal High-Value,53,3995.0,21.0
+TP01861,3,At-Risk Regulars,19,1494.0,20.0
+TP00505,1,New & Low-Spend,11,3282.0,12.0
+TP02265,0,Loyal High-Value,37,3888.0,26.0
+TP00603,1,New & Low-Spend,4,1196.0,0.0
+TP01745,0,Loyal High-Value,35,6288.0,14.0
+TP00016,0,Loyal High-Value,44,5485.0,25.0
+TP01828,1,New & Low-Spend,9,2188.0,22.0
+TP01686,2,Dormant / Lapsed,0,0.0,999.0
+TP01863,3,At-Risk Regulars,18,1740.0,18.0
+TP00551,1,New & Low-Spend,2,898.0,6.0
+TP00094,3,At-Risk Regulars,31,1495.0,7.0
+TP02307,3,At-Risk Regulars,13,5382.0,2.0
+TP01806,1,New & Low-Spend,1,599.0,10.0
+TP00284,2,Dormant / Lapsed,0,0.0,999.0
+TP02354,1,New & Low-Spend,10,2988.0,4.0
+TP01162,0,Loyal High-Value,39,3588.0,31.0
+TP00196,1,New & Low-Spend,2,898.0,9.0
+TP02140,3,At-Risk Regulars,20,2490.0,2.0
+TP00749,0,Loyal High-Value,38,5088.0,23.0
+TP01831,3,At-Risk Regulars,25,995.0,8.0
+TP01376,3,At-Risk Regulars,16,1488.0,19.0
+TP02166,3,At-Risk Regulars,18,3594.0,22.0
+TP00262,1,New & Low-Spend,12,3888.0,22.0
+TP00650,3,At-Risk Regulars,24,6876.0,9.0
+TP00591,1,New & Low-Spend,11,2490.0,44.0
+TP01749,3,At-Risk Regulars,27,5994.0,22.0
+TP02316,1,New & Low-Spend,5,3392.0,39.0
+TP00321,1,New & Low-Spend,15,1488.0,7.0
+TP01375,0,Loyal High-Value,37,2988.0,0.0
+TP01966,1,New & Low-Spend,4,1992.0,6.0
+TP00633,1,New & Low-Spend,3,1494.0,12.0
+TP01888,1,New & Low-Spend,1,449.0,3.0
+TP00319,1,New & Low-Spend,8,1740.0,25.0
+TP00844,3,At-Risk Regulars,27,2988.0,19.0
+TP00380,0,Loyal High-Value,38,2694.0,15.0
+TP01386,0,Loyal High-Value,36,2988.0,22.0
+TP02047,3,At-Risk Regulars,16,1495.0,19.0
+TP01959,1,New & Low-Spend,9,1488.0,21.0
+TP00154,3,At-Risk Regulars,24,1194.0,19.0
+TP00088,1,New & Low-Spend,9,995.0,7.0
+TP01308,1,New & Low-Spend,5,1044.0,65.0
+TP00928,1,New & Low-Spend,1,449.0,19.0
+TP01307,1,New & Low-Spend,12,1794.0,4.0
+TP00457,1,New & Low-Spend,6,1740.0,12.0
+TP00489,1,New & Low-Spend,8,2988.0,3.0
+TP00604,1,New & Low-Spend,11,4485.0,6.0
+TP01718,3,At-Risk Regulars,17,995.0,27.0
+TP00498,3,At-Risk Regulars,22,995.0,11.0
+TP02051,3,At-Risk Regulars,22,3485.0,15.0
+TP00482,3,At-Risk Regulars,26,3995.0,38.0
+TP01424,3,At-Risk Regulars,30,2592.0,30.0
+TP02020,0,Loyal High-Value,40,1488.0,4.0
+TP00082,1,New & Low-Spend,13,1794.0,19.0
+TP01933,3,At-Risk Regulars,21,3995.0,19.0
+TP00246,3,At-Risk Regulars,17,1495.0,18.0
+TP00503,0,Loyal High-Value,39,2490.0,22.0
+TP01346,1,New & Low-Spend,5,796.0,38.0
+TP01927,3,At-Risk Regulars,22,1495.0,12.0
+TP00115,0,Loyal High-Value,58,4182.0,27.0
+TP01506,1,New & Low-Spend,5,1797.0,4.0
+TP00760,0,Loyal High-Value,46,1296.0,38.0
+TP01466,2,Dormant / Lapsed,0,0.0,999.0
+TP00513,1,New & Low-Spend,11,3282.0,23.0
+TP00049,3,At-Risk Regulars,24,4794.0,20.0
+TP02221,3,At-Risk Regulars,27,3594.0,23.0
+TP01716,3,At-Risk Regulars,20,2995.0,37.0
+TP01494,0,Loyal High-Value,38,3588.0,20.0
+TP00988,3,At-Risk Regulars,18,1196.0,4.0
+TP00609,1,New & Low-Spend,2,1198.0,17.0
+TP00930,1,New & Low-Spend,1,599.0,11.0
+TP01094,3,At-Risk Regulars,20,2088.0,12.0
+TP00512,0,Loyal High-Value,46,3282.0,7.0
+TP00891,3,At-Risk Regulars,26,2988.0,14.0
+TP01874,3,At-Risk Regulars,27,1794.0,23.0
+TP01210,1,New & Low-Spend,4,2592.0,8.0
+TP00330,1,New & Low-Spend,2,898.0,11.0
+TP00871,1,New & Low-Spend,11,2735.0,21.0
+TP00127,2,Dormant / Lapsed,0,0.0,999.0
+TP02187,0,Loyal High-Value,39,796.0,22.0
+TP01123,1,New & Low-Spend,5,3392.0,25.0
+TP01623,3,At-Risk Regulars,25,995.0,0.0
+TP01789,1,New & Low-Spend,11,992.0,14.0
+TP02243,1,New & Low-Spend,13,1796.0,18.0
+TP00799,0,Loyal High-Value,51,5994.0,17.0
+TP01349,3,At-Risk Regulars,31,1740.0,2.0
+TP00817,1,New & Low-Spend,5,2490.0,4.0
+TP02044,0,Loyal High-Value,35,3594.0,4.0
+TP00173,3,At-Risk Regulars,16,5382.0,22.0
+TP02400,1,New & Low-Spend,4,1494.0,3.0
+TP01901,0,Loyal High-Value,37,2988.0,25.0
+TP00079,0,Loyal High-Value,38,2788.0,5.0
+TP00697,0,Loyal High-Value,49,5485.0,4.0
+TP01797,0,Loyal High-Value,39,597.0,22.0
+TP01101,0,Loyal High-Value,39,1488.0,17.0
+TP00849,0,Loyal High-Value,44,2592.0,23.0
+TP00968,3,At-Risk Regulars,15,4388.0,20.0
+TP01181,3,At-Risk Regulars,13,3594.0,10.0
+TP01311,1,New & Low-Spend,14,2382.0,19.0
+TP01752,2,Dormant / Lapsed,0,0.0,999.0
+TP01018,0,Loyal High-Value,42,3291.0,10.0
+TP00472,3,At-Risk Regulars,27,3282.0,22.0
+TP01228,2,Dormant / Lapsed,0,0.0,999.0
+TP01455,3,At-Risk Regulars,17,1240.0,17.0
+TP01764,3,At-Risk Regulars,29,2088.0,27.0
+TP00449,3,At-Risk Regulars,25,2694.0,9.0
+TP00398,1,New & Low-Spend,4,2592.0,21.0
+TP01562,3,At-Risk Regulars,23,2995.0,3.0
+TP00138,0,Loyal High-Value,35,5676.0,14.0
+TP00408,3,At-Risk Regulars,31,2988.0,20.0
+TP01344,0,Loyal High-Value,42,4182.0,24.0
+TP01124,1,New & Low-Spend,7,2490.0,37.0
+TP01315,3,At-Risk Regulars,17,4182.0,15.0
+TP02389,3,At-Risk Regulars,20,4182.0,17.0
+TP01948,1,New & Low-Spend,5,995.0,23.0
+TP00607,3,At-Risk Regulars,28,1794.0,18.0
+TP00026,0,Loyal High-Value,38,2088.0,6.0
+TP00823,0,Loyal High-Value,36,1495.0,15.0
+TP00125,0,Loyal High-Value,52,4182.0,11.0
+TP01693,0,Loyal High-Value,40,2988.0,5.0
+TP01769,3,At-Risk Regulars,18,796.0,5.0
+TP02361,0,Loyal High-Value,46,4182.0,9.0
+TP02320,3,At-Risk Regulars,26,2245.0,4.0
+TP01208,0,Loyal High-Value,37,3196.0,2.0
+TP02073,3,At-Risk Regulars,21,2245.0,11.0
+TP00812,1,New & Low-Spend,7,2694.0,6.0
+TP01296,3,At-Risk Regulars,27,5382.0,7.0
+TP02312,0,Loyal High-Value,58,5382.0,27.0
+TP02372,3,At-Risk Regulars,25,1495.0,12.0
+TP02070,1,New & Low-Spend,6,5088.0,12.0
+TP01427,2,Dormant / Lapsed,0,0.0,999.0
+TP00669,0,Loyal High-Value,38,4485.0,3.0
+TP01067,1,New & Low-Spend,2,498.0,8.0
+TP00161,3,At-Risk Regulars,23,1495.0,8.0
+TP01783,3,At-Risk Regulars,12,5382.0,22.0
+TP00559,3,At-Risk Regulars,19,3594.0,20.0
+TP00774,2,Dormant / Lapsed,0,0.0,999.0
+TP00181,1,New & Low-Spend,3,897.0,8.0
+TP01653,0,Loyal High-Value,39,3282.0,1.0
+TP00663,1,New & Low-Spend,13,2245.0,13.0
+TP02087,1,New & Low-Spend,3,744.0,9.0
+TP02150,3,At-Risk Regulars,28,2490.0,14.0
+TP00480,3,At-Risk Regulars,19,2988.0,11.0
+TP01225,1,New & Low-Spend,4,3392.0,17.0
+TP02373,1,New & Low-Spend,9,1392.0,24.0
+TP01546,1,New & Low-Spend,3,996.0,6.0
+TP00923,0,Loyal High-Value,46,5485.0,14.0
+TP00070,1,New & Low-Spend,6,1495.0,24.0
+TP01730,3,At-Risk Regulars,20,1240.0,17.0
+TP00721,3,At-Risk Regulars,27,2088.0,1.0
+TP01161,3,At-Risk Regulars,27,2088.0,14.0
+TP02211,3,At-Risk Regulars,22,3995.0,24.0
+TP00429,3,At-Risk Regulars,12,5088.0,20.0
+TP00873,0,Loyal High-Value,54,5994.0,18.0
+TP01343,1,New & Low-Spend,13,1794.0,0.0
+TP00868,0,Loyal High-Value,34,5485.0,16.0
+TP01652,1,New & Low-Spend,7,1194.0,4.0
+TP01359,1,New & Low-Spend,2,1598.0,22.0
+TP00478,1,New & Low-Spend,6,2245.0,11.0
+TP01522,2,Dormant / Lapsed,0,0.0,999.0
+TP00841,1,New & Low-Spend,5,3240.0,9.0
+TP01832,1,New & Low-Spend,9,5088.0,4.0
+TP01329,3,At-Risk Regulars,30,2088.0,18.0
+TP00573,0,Loyal High-Value,47,3240.0,15.0
+TP00171,3,At-Risk Regulars,19,3730.0,51.0
+TP01025,0,Loyal High-Value,38,2694.0,13.0
+TP01180,3,At-Risk Regulars,29,796.0,12.0
+TP01269,0,Loyal High-Value,35,4730.0,55.0
+TP02291,3,At-Risk Regulars,18,5382.0,14.0
+TP00421,1,New & Low-Spend,5,992.0,26.0
+TP00590,3,At-Risk Regulars,31,2088.0,0.0
+TP02294,1,New & Low-Spend,10,1794.0,9.0
+TP01617,1,New & Low-Spend,6,2995.0,12.0
+TP01711,0,Loyal High-Value,35,496.0,15.0
+TP01076,2,Dormant / Lapsed,0,0.0,999.0
+TP01472,1,New & Low-Spend,5,1740.0,4.0
+TP01578,3,At-Risk Regulars,16,3594.0,20.0
+TP02263,3,At-Risk Regulars,12,6876.0,3.0
+TP01780,1,New & Low-Spend,3,1494.0,19.0
+TP00302,0,Loyal High-Value,38,3282.0,25.0
+TP01351,3,At-Risk Regulars,18,2988.0,6.0
+TP01505,3,At-Risk Regulars,28,2188.0,47.0
+TP02147,1,New & Low-Spend,4,2544.0,18.0
+TP01340,3,At-Risk Regulars,19,2694.0,6.0
+TP01440,3,At-Risk Regulars,26,3240.0,41.0
+TP01409,1,New & Low-Spend,2,996.0,16.0
+TP02335,1,New & Low-Spend,5,1796.0,27.0
+TP01354,1,New & Low-Spend,10,1194.0,10.0
+TP02090,3,At-Risk Regulars,26,1194.0,3.0
+TP00972,0,Loyal High-Value,48,2694.0,13.0
+TP01593,3,At-Risk Regulars,20,3996.0,6.0
+TP00320,0,Loyal High-Value,39,1488.0,3.0
+TP00412,1,New & Low-Spend,14,1992.0,48.0
+TP00434,3,At-Risk Regulars,16,3196.0,25.0
+TP00250,3,At-Risk Regulars,30,1196.0,79.0
+TP00539,1,New & Low-Spend,3,3144.0,18.0
+TP02244,3,At-Risk Regulars,29,1194.0,7.0
+TP00680,1,New & Low-Spend,11,2788.0,4.0
+TP01133,3,At-Risk Regulars,25,1495.0,5.0
+TP01618,1,New & Low-Spend,12,992.0,39.0
+TP00273,0,Loyal High-Value,33,2245.0,38.0
+TP01731,3,At-Risk Regulars,25,1495.0,5.0
+TP00615,3,At-Risk Regulars,19,3282.0,5.0
+TP00083,3,At-Risk Regulars,29,2245.0,20.0
+TP00135,3,At-Risk Regulars,18,3485.0,8.0
+TP01819,0,Loyal High-Value,34,2088.0,20.0
+TP01960,0,Loyal High-Value,35,2694.0,16.0
+TP00771,3,At-Risk Regulars,23,5088.0,6.0
+TP01778,0,Loyal High-Value,35,1992.0,44.0
+TP00757,1,New & Low-Spend,5,1796.0,18.0
+TP02377,1,New & Low-Spend,1,199.0,24.0
+TP00237,3,At-Risk Regulars,31,5088.0,2.0
+TP00992,0,Loyal High-Value,51,3995.0,42.0
+TP02109,0,Loyal High-Value,47,2245.0,6.0
+TP00350,0,Loyal High-Value,42,6288.0,27.0
+TP01219,1,New & Low-Spend,5,2490.0,21.0
+TP00374,3,At-Risk Regulars,19,3392.0,54.0
+TP00394,3,At-Risk Regulars,29,4240.0,1.0
+TP00870,0,Loyal High-Value,36,2988.0,12.0
+TP02102,1,New & Low-Spend,2,898.0,1.0
+TP02343,0,Loyal High-Value,48,6582.0,21.0
+TP00937,0,Loyal High-Value,45,1797.0,16.0
+TP01669,0,Loyal High-Value,33,5382.0,22.0
+TP00966,1,New & Low-Spend,1,299.0,25.0
+TP01249,3,At-Risk Regulars,28,4995.0,11.0
+TP02018,0,Loyal High-Value,35,3888.0,21.0
+TP01989,0,Loyal High-Value,56,5382.0,21.0
+TP01804,0,Loyal High-Value,34,5088.0,17.0
+TP02138,1,New & Low-Spend,2,898.0,14.0
+TP01045,0,Loyal High-Value,38,2245.0,16.0
+TP00631,0,Loyal High-Value,47,2995.0,16.0
+TP01116,1,New & Low-Spend,4,2592.0,19.0
+TP01542,1,New & Low-Spend,13,2091.0,42.0
+TP02048,3,At-Risk Regulars,25,1495.0,4.0
+TP00018,1,New & Low-Spend,12,1794.0,16.0
+TP01754,0,Loyal High-Value,40,6582.0,19.0
+TP00517,1,New & Low-Spend,1,498.0,5.0
+TP00081,0,Loyal High-Value,48,2490.0,3.0
+TP01318,3,At-Risk Regulars,20,3594.0,12.0
+TP00329,3,At-Risk Regulars,31,4730.0,8.0
+TP02363,1,New & Low-Spend,13,2735.0,24.0
+TP01514,0,Loyal High-Value,42,3485.0,36.0
+TP01920,3,At-Risk Regulars,21,2995.0,24.0
+TP00431,1,New & Low-Spend,9,3282.0,5.0
+TP01511,1,New & Low-Spend,8,1794.0,19.0
+TP02118,0,Loyal High-Value,43,2735.0,42.0
+TP00239,3,At-Risk Regulars,29,2988.0,11.0
+TP00876,3,At-Risk Regulars,12,6288.0,11.0
+TP00095,2,Dormant / Lapsed,0,0.0,999.0
+TP01014,3,At-Risk Regulars,27,2245.0,5.0
+TP00307,1,New & Low-Spend,4,1196.0,25.0
+TP00797,0,Loyal High-Value,37,4476.0,9.0
+TP00527,1,New & Low-Spend,1,599.0,20.0
+TP00056,2,Dormant / Lapsed,0,0.0,999.0
+TP01268,1,New & Low-Spend,7,1044.0,47.0
+TP01906,1,New & Low-Spend,3,496.0,47.0
+TP00905,3,At-Risk Regulars,21,1794.0,3.0
+TP00487,1,New & Low-Spend,4,2592.0,19.0
+TP01083,1,New & Low-Spend,2,1296.0,14.0
+TP00252,1,New & Low-Spend,4,2396.0,16.0
+TP02152,1,New & Low-Spend,11,3240.0,55.0
+TP02142,0,Loyal High-Value,39,4182.0,14.0
+TP02356,3,At-Risk Regulars,17,3485.0,2.0
+TP01761,1,New & Low-Spend,19,496.0,105.0
+TP02079,0,Loyal High-Value,34,1782.0,16.0
+TP01910,0,Loyal High-Value,33,1488.0,5.0
+TP00261,0,Loyal High-Value,34,897.0,81.0
+TP00715,3,At-Risk Regulars,17,2088.0,3.0
+TP01273,0,Loyal High-Value,33,1194.0,25.0
+TP00247,0,Loyal High-Value,57,4995.0,9.0
+TP00867,1,New & Low-Spend,4,1196.0,10.0
+TP00894,3,At-Risk Regulars,26,1488.0,12.0
+TP00562,3,At-Risk Regulars,18,2995.0,22.0
+TP01230,3,At-Risk Regulars,26,2088.0,8.0
+TP01748,0,Loyal High-Value,37,2245.0,38.0
+TP00301,3,At-Risk Regulars,18,2988.0,6.0
+TP01829,3,At-Risk Regulars,31,1797.0,15.0
+TP02025,3,At-Risk Regulars,16,2245.0,7.0
+TP02299,0,Loyal High-Value,36,1740.0,5.0
+TP00403,3,At-Risk Regulars,19,2980.0,23.0
+TP01143,3,At-Risk Regulars,25,2088.0,14.0
+TP01936,1,New & Low-Spend,3,1347.0,19.0
+TP00103,3,At-Risk Regulars,31,1488.0,8.0
+TP00223,3,At-Risk Regulars,32,1794.0,3.0
+TP01970,3,At-Risk Regulars,25,6288.0,19.0
+TP02295,3,At-Risk Regulars,25,1488.0,3.0
+TP02089,1,New & Low-Spend,8,3594.0,15.0
+TP00439,0,Loyal High-Value,32,5730.0,8.0
+TP01698,3,At-Risk Regulars,22,3485.0,14.0
+TP01277,1,New & Low-Spend,7,2988.0,16.0
+TP00924,0,Loyal High-Value,55,4584.0,2.0
+TP00401,3,At-Risk Regulars,17,1495.0,7.0
+TP01929,0,Loyal High-Value,43,5088.0,11.0
+TP02393,3,At-Risk Regulars,26,1191.0,37.0
+TP01981,1,New & Low-Spend,10,2788.0,2.0
+TP01713,0,Loyal High-Value,33,3594.0,14.0
+TP01501,1,New & Low-Spend,1,449.0,21.0
+TP00351,1,New & Low-Spend,4,2592.0,12.0
+TP01086,3,At-Risk Regulars,25,3730.0,36.0
+TP02351,3,At-Risk Regulars,17,3995.0,41.0
+TP00243,0,Loyal High-Value,39,2088.0,18.0
+TP01586,0,Loyal High-Value,46,5382.0,7.0
+TP00722,3,At-Risk Regulars,20,2735.0,8.0
+TP00778,0,Loyal High-Value,56,4995.0,35.0
+TP01504,1,New & Low-Spend,3,2544.0,16.0
+TP01264,3,At-Risk Regulars,26,1488.0,27.0
+TP00753,1,New & Low-Spend,12,1794.0,17.0
+TP00339,1,New & Low-Spend,11,2245.0,55.0
+TP01574,3,At-Risk Regulars,26,4182.0,7.0
+TP00182,1,New & Low-Spend,2,599.0,15.0
+TP02088,0,Loyal High-Value,46,2245.0,29.0
+TP00064,3,At-Risk Regulars,16,4182.0,2.0
+TP00285,3,At-Risk Regulars,18,2088.0,19.0
+TP01464,1,New & Low-Spend,5,3995.0,16.0
+TP00920,3,At-Risk Regulars,21,3594.0,11.0
+TP00999,0,Loyal High-Value,37,1488.0,11.0
+TP00188,0,Loyal High-Value,38,2091.0,19.0
+TP00922,3,At-Risk Regulars,30,2490.0,2.0
+TP01339,1,New & Low-Spend,3,348.0,5.0
+TP00811,3,At-Risk Regulars,16,5676.0,2.0
+TP00377,1,New & Low-Spend,4,1196.0,12.0
+TP02149,1,New & Low-Spend,6,2592.0,24.0
+TP00318,0,Loyal High-Value,45,5676.0,14.0
+TP01190,1,New & Low-Spend,6,1740.0,16.0
+TP01976,3,At-Risk Regulars,31,2988.0,3.0
+TP00072,0,Loyal High-Value,52,6288.0,8.0
+TP00033,0,Loyal High-Value,37,3282.0,6.0
+TP00621,0,Loyal High-Value,48,3196.0,40.0
+TP00037,0,Loyal High-Value,33,1392.0,10.0
+TP01518,3,At-Risk Regulars,17,4485.0,17.0
+TP01771,1,New & Low-Spend,15,1495.0,26.0
+TP01579,1,New & Low-Spend,6,1796.0,20.0
+TP00504,1,New & Low-Spend,2,996.0,20.0
+TP01418,0,Loyal High-Value,45,3730.0,45.0
+TP01503,3,At-Risk Regulars,23,3588.0,50.0
+TP01803,1,New & Low-Spend,4,992.0,14.0
+TP00378,0,Loyal High-Value,37,1196.0,7.0
+TP01373,0,Loyal High-Value,38,2396.0,25.0
+TP02036,1,New & Low-Spend,6,1794.0,9.0
+TP01404,3,At-Risk Regulars,16,2490.0,9.0
+TP00857,1,New & Low-Spend,7,1985.0,16.0
+TP01112,1,New & Low-Spend,5,1944.0,17.0
+TP02117,1,New & Low-Spend,10,1495.0,4.0
+TP00739,1,New & Low-Spend,11,992.0,50.0
+TP01791,3,At-Risk Regulars,23,1495.0,21.0
+TP01809,1,New & Low-Spend,4,1196.0,12.0
+TP01047,1,New & Low-Spend,9,1196.0,12.0
+TP01743,3,At-Risk Regulars,21,2490.0,26.0
+TP02007,0,Loyal High-Value,33,1495.0,10.0
+TP02068,0,Loyal High-Value,37,2245.0,29.0
+TP02113,0,Loyal High-Value,50,1347.0,26.0
+TP00956,3,At-Risk Regulars,21,995.0,24.0
+TP00960,1,New & Low-Spend,8,2988.0,5.0
+TP01416,0,Loyal High-Value,60,4794.0,12.0
+TP02124,3,At-Risk Regulars,26,1240.0,24.0
+TP01900,1,New & Low-Spend,10,2490.0,22.0
+TP01898,0,Loyal High-Value,46,4995.0,22.0
+TP01604,1,New & Low-Spend,6,2088.0,24.0
+TP00278,0,Loyal High-Value,33,1794.0,11.0
+TP01581,1,New & Low-Spend,4,1044.0,18.0
+TP00228,0,Loyal High-Value,36,1796.0,54.0
+TP00020,1,New & Low-Spend,4,1992.0,14.0
+TP00304,3,At-Risk Regulars,28,1194.0,27.0
+TP01846,3,At-Risk Regulars,23,1794.0,20.0
+TP01286,1,New & Low-Spend,3,1198.0,39.0
+TP01934,1,New & Low-Spend,5,2245.0,22.0
+TP01838,3,At-Risk Regulars,19,597.0,77.0
+TP00996,3,At-Risk Regulars,24,1794.0,25.0
+TP01952,1,New & Low-Spend,15,1495.0,23.0
+TP02288,2,Dormant / Lapsed,0,0.0,999.0
+TP00717,3,At-Risk Regulars,22,3594.0,23.0
+TP01751,1,New & Low-Spend,6,995.0,4.0
+TP00005,1,New & Low-Spend,6,4794.0,0.0
+TP00084,0,Loyal High-Value,44,5994.0,11.0
+TP02167,3,At-Risk Regulars,26,4995.0,33.0
+TP02223,1,New & Low-Spend,14,1392.0,18.0
+TP02177,1,New & Low-Spend,15,796.0,13.0
+TP00518,1,New & Low-Spend,16,992.0,53.0
+TP00172,1,New & Low-Spend,1,648.0,8.0
+TP00184,0,Loyal High-Value,45,5994.0,25.0
+TP01873,0,Loyal High-Value,42,6876.0,16.0
+TP00698,3,At-Risk Regulars,31,3888.0,8.0
+TP00226,2,Dormant / Lapsed,0,0.0,999.0
+TP00762,1,New & Low-Spend,5,3995.0,9.0
+TP00279,0,Loyal High-Value,43,2988.0,16.0
+TP01575,0,Loyal High-Value,48,1641.0,23.0
+TP02119,3,At-Risk Regulars,27,1794.0,25.0
+TP01414,3,At-Risk Regulars,22,1196.0,4.0
+TP01171,1,New & Low-Spend,1,498.0,23.0
+TP01222,0,Loyal High-Value,34,1794.0,19.0
+TP01465,1,New & Low-Spend,4,3196.0,20.0
+TP01890,0,Loyal High-Value,58,4476.0,18.0
+TP00132,0,Loyal High-Value,47,2694.0,14.0
+TP00531,0,Loyal High-Value,44,3594.0,27.0
+TP01818,3,At-Risk Regulars,21,995.0,2.0
+TP00277,0,Loyal High-Value,33,2735.0,39.0
+TP00211,0,Loyal High-Value,41,3888.0,4.0
+TP01250,3,At-Risk Regulars,15,2245.0,20.0
+TP02066,3,At-Risk Regulars,23,6288.0,2.0
+TP01096,2,Dormant / Lapsed,0,0.0,999.0
+TP00952,3,At-Risk Regulars,15,3888.0,8.0
+TP00919,3,At-Risk Regulars,28,1495.0,9.0
+TP01795,0,Loyal High-Value,45,3282.0,14.0
+TP02334,3,At-Risk Regulars,19,1794.0,12.0
+TP00346,3,At-Risk Regulars,25,1488.0,13.0
+TP00348,3,At-Risk Regulars,23,3594.0,14.0
+TP00597,3,At-Risk Regulars,24,4995.0,8.0
+TP02274,1,New & Low-Spend,8,3282.0,3.0
+TP01938,3,At-Risk Regulars,17,1194.0,2.0
+TP01526,3,At-Risk Regulars,28,1196.0,48.0
+TP00316,2,Dormant / Lapsed,0,0.0,999.0
+TP00522,1,New & Low-Spend,5,1740.0,8.0
+TP00944,2,Dormant / Lapsed,0,0.0,999.0
+TP00102,0,Loyal High-Value,44,4182.0,25.0
+TP01776,0,Loyal High-Value,36,2988.0,17.0
+TP01004,3,At-Risk Regulars,30,2490.0,22.0
+TP01868,3,At-Risk Regulars,26,5240.0,14.0
+TP02302,0,Loyal High-Value,34,3594.0,6.0
+TP01632,1,New & Low-Spend,2,1296.0,21.0
+TP01391,3,At-Risk Regulars,29,2988.0,6.0
+TP01298,3,At-Risk Regulars,21,3594.0,21.0
+TP01947,1,New & Low-Spend,5,496.0,4.0
+TP00397,1,New & Low-Spend,2,1696.0,19.0
+TP02374,1,New & Low-Spend,7,1194.0,22.0
+TP01400,3,At-Risk Regulars,23,1392.0,19.0
+TP02123,0,Loyal High-Value,37,2396.0,8.0
+TP01097,1,New & Low-Spend,15,1196.0,8.0
+TP01817,3,At-Risk Regulars,17,3240.0,10.0
+TP02009,3,At-Risk Regulars,18,3485.0,23.0
+TP01538,0,Loyal High-Value,59,4995.0,5.0
+TP01685,1,New & Low-Spend,1,599.0,13.0
+TP00807,3,At-Risk Regulars,28,4584.0,37.0
+TP00488,3,At-Risk Regulars,22,1740.0,10.0
+TP00984,3,At-Risk Regulars,25,1191.0,23.0
+TP01232,2,Dormant / Lapsed,0,0.0,999.0
+TP00511,3,At-Risk Regulars,14,4794.0,24.0
+TP00785,0,Loyal High-Value,42,2245.0,12.0
+TP00297,3,At-Risk Regulars,13,5088.0,15.0
+TP01548,0,Loyal High-Value,34,4584.0,7.0
+TP00910,3,At-Risk Regulars,26,1740.0,3.0
+TP02023,1,New & Low-Spend,1,599.0,3.0
+TP02120,0,Loyal High-Value,37,1794.0,22.0
+TP01458,1,New & Low-Spend,10,1240.0,14.0
+TP00877,3,At-Risk Regulars,16,4182.0,11.0
+TP01597,0,Loyal High-Value,38,1794.0,9.0
+TP02336,1,New & Low-Spend,14,1194.0,24.0
+TP00426,1,New & Low-Spend,10,3888.0,23.0
+TP00493,0,Loyal High-Value,38,1740.0,50.0
+TP00265,1,New & Low-Spend,5,3995.0,17.0
+TP00093,1,New & Low-Spend,5,1044.0,4.0
+TP02027,3,At-Risk Regulars,29,5240.0,40.0
+TP00594,1,New & Low-Spend,5,2995.0,12.0
+TP00456,0,Loyal High-Value,45,2995.0,37.0
+TP01856,0,Loyal High-Value,36,4182.0,22.0
+TP01117,0,Loyal High-Value,34,3594.0,23.0
+TP02058,1,New & Low-Spend,1,348.0,9.0
+TP00654,0,Loyal High-Value,44,897.0,32.0
+TP01417,3,At-Risk Regulars,19,3282.0,20.0
+TP01323,1,New & Low-Spend,7,1495.0,38.0
+TP02344,0,Loyal High-Value,40,1794.0,13.0
+TP02110,1,New & Low-Spend,5,1495.0,24.0
+TP00881,0,Loyal High-Value,48,2088.0,19.0
+TP01983,0,Loyal High-Value,52,6876.0,6.0
+TP01493,3,At-Risk Regulars,18,897.0,86.0
+TP01516,0,Loyal High-Value,40,5088.0,10.0
+TP00606,0,Loyal High-Value,38,3594.0,8.0
+TP01176,3,At-Risk Regulars,17,2694.0,24.0
+TP01282,0,Loyal High-Value,41,2694.0,22.0
+TP00951,1,New & Low-Spend,5,898.0,76.0
+TP01054,3,At-Risk Regulars,17,1740.0,42.0
+TP00424,1,New & Low-Spend,2,598.0,8.0
+TP02145,0,Loyal High-Value,38,995.0,20.0
+TP00179,1,New & Low-Spend,8,3888.0,12.0
+TP00091,1,New & Low-Spend,4,1992.0,27.0
+TP01394,1,New & Low-Spend,2,696.0,25.0
+TP00516,3,At-Risk Regulars,28,4794.0,11.0
+TP00024,0,Loyal High-Value,36,2188.0,9.0
+TP01130,1,New & Low-Spend,4,2397.0,19.0
+TP02369,0,Loyal High-Value,55,4584.0,10.0
+TP01998,3,At-Risk Regulars,26,4995.0,19.0
+TP02214,3,At-Risk Regulars,18,2088.0,25.0
+TP02259,3,At-Risk Regulars,27,3594.0,3.0
+TP02383,0,Loyal High-Value,43,5382.0,24.0
+TP00459,3,At-Risk Regulars,22,1495.0,6.0
+TP00270,0,Loyal High-Value,33,2245.0,4.0
+TP02231,1,New & Low-Spend,6,3392.0,5.0
+TP02060,3,At-Risk Regulars,24,1194.0,12.0
+TP01182,1,New & Low-Spend,10,1944.0,52.0
+TP02069,1,New & Low-Spend,6,5240.0,19.0
+TP02197,3,At-Risk Regulars,13,5382.0,10.0
+TP01274,0,Loyal High-Value,44,1796.0,26.0
+TP01085,3,At-Risk Regulars,25,1495.0,23.0
+TP00105,2,Dormant / Lapsed,0,0.0,999.0
+TP00713,3,At-Risk Regulars,18,4485.0,24.0
+TP01810,3,At-Risk Regulars,29,3594.0,6.0
+TP01223,0,Loyal High-Value,59,5088.0,3.0
+TP02128,3,At-Risk Regulars,20,5994.0,20.0
+TP01378,3,At-Risk Regulars,14,2995.0,14.0
+TP02015,1,New & Low-Spend,11,5485.0,10.0
+TP00415,3,At-Risk Regulars,13,3576.0,27.0
+TP00382,0,Loyal High-Value,50,2490.0,4.0
+TP00809,1,New & Low-Spend,12,1240.0,7.0
+TP00931,1,New & Low-Spend,2,999.0,53.0
+TP01415,0,Loyal High-Value,35,1485.0,45.0
+TP00276,3,At-Risk Regulars,31,2088.0,8.0
+TP01240,3,At-Risk Regulars,19,2490.0,14.0
+TP01357,3,At-Risk Regulars,14,3240.0,8.0
+TP01565,0,Loyal High-Value,48,4794.0,4.0
+TP01902,0,Loyal High-Value,36,1794.0,12.0
+TP00816,0,Loyal High-Value,36,6288.0,4.0
+TP01095,3,At-Risk Regulars,20,2490.0,15.0
+TP01588,0,Loyal High-Value,33,4240.0,4.0
+TP00396,0,Loyal High-Value,37,1240.0,20.0
+TP01525,3,At-Risk Regulars,31,2735.0,26.0
+TP01131,0,Loyal High-Value,38,2188.0,55.0
+TP01104,3,At-Risk Regulars,19,2490.0,7.0
+TP01945,1,New & Low-Spend,9,1194.0,8.0
+TP00658,0,Loyal High-Value,34,5994.0,7.0
+TP01642,0,Loyal High-Value,35,3888.0,4.0
+TP00761,1,New & Low-Spend,13,2735.0,11.0
+TP02240,1,New & Low-Spend,5,4192.0,9.0
+TP01281,0,Loyal High-Value,45,2980.0,24.0
+TP01820,1,New & Low-Spend,14,2382.0,27.0
+TP02012,1,New & Low-Spend,4,1992.0,16.0
+TP00336,0,Loyal High-Value,40,5994.0,21.0
+TP01649,0,Loyal High-Value,41,4182.0,16.0
+TP00150,0,Loyal High-Value,53,6876.0,8.0
+TP00092,3,At-Risk Regulars,20,1794.0,13.0
+TP01005,3,At-Risk Regulars,18,2088.0,16.0
+TP02227,3,At-Risk Regulars,29,5994.0,20.0
+TP01763,1,New & Low-Spend,6,2988.0,16.0
+TP01258,1,New & Low-Spend,11,1488.0,27.0
+TP01174,0,Loyal High-Value,40,5088.0,25.0
+TP02310,0,Loyal High-Value,48,5676.0,12.0
+TP00315,1,New & Low-Spend,3,897.0,15.0
+TP01879,1,New & Low-Spend,1,648.0,14.0
+TP00725,1,New & Low-Spend,14,1488.0,8.0
+TP00579,3,At-Risk Regulars,21,1485.0,21.0
+TP00752,0,Loyal High-Value,39,2088.0,3.0
+TP01423,0,Loyal High-Value,34,3240.0,42.0
+TP02271,3,At-Risk Regulars,22,1495.0,11.0
+TP02194,3,At-Risk Regulars,20,5485.0,14.0
+TP01471,3,At-Risk Regulars,21,995.0,15.0
+TP01364,3,At-Risk Regulars,26,995.0,7.0
+TP01507,0,Loyal High-Value,44,2988.0,24.0
+TP00869,0,Loyal High-Value,47,2694.0,15.0
+TP01053,0,Loyal High-Value,35,696.0,66.0
+TP00507,3,At-Risk Regulars,29,1794.0,12.0
+TP00267,2,Dormant / Lapsed,0,0.0,999.0
+TP00901,1,New & Low-Spend,5,1495.0,7.0
+TP00973,1,New & Low-Spend,14,1194.0,10.0
+TP02392,1,New & Low-Spend,6,3282.0,9.0
+TP01058,3,At-Risk Regulars,22,1194.0,14.0
+TP00535,1,New & Low-Spend,2,996.0,17.0
+TP00815,1,New & Low-Spend,8,1194.0,22.0
+TP00727,3,At-Risk Regulars,31,3282.0,11.0
+TP00699,3,At-Risk Regulars,29,1495.0,20.0
+TP00532,1,New & Low-Spend,6,1196.0,32.0
+TP00509,0,Loyal High-Value,32,2995.0,20.0
+TP01883,1,New & Low-Spend,1,449.0,23.0
+TP01198,3,At-Risk Regulars,22,3588.0,26.0
+TP01995,0,Loyal High-Value,36,2988.0,14.0
+TP02234,0,Loyal High-Value,34,3392.0,43.0
+TP00368,0,Loyal High-Value,38,3594.0,2.0
+TP00113,0,Loyal High-Value,38,5382.0,14.0
+TP02242,0,Loyal High-Value,48,2735.0,2.0
+TP01971,0,Loyal High-Value,44,5994.0,19.0
+TP01826,0,Loyal High-Value,36,2592.0,27.0
+TP02001,1,New & Low-Spend,13,1797.0,30.0
+TP02229,0,Loyal High-Value,34,2995.0,5.0
+TP00735,0,Loyal High-Value,47,3485.0,27.0
+TP02203,0,Loyal High-Value,39,4485.0,14.0
+TP02261,0,Loyal High-Value,53,3784.0,12.0
+TP02317,0,Loyal High-Value,34,3588.0,12.0
+TP00218,3,At-Risk Regulars,24,2245.0,18.0
+TP00763,1,New & Low-Spend,12,1392.0,19.0
+TP00779,2,Dormant / Lapsed,0,0.0,999.0
+TP00363,0,Loyal High-Value,42,1392.0,14.0
+TP01646,3,At-Risk Regulars,29,3995.0,24.0
+TP02026,1,New & Low-Spend,3,1494.0,3.0
+TP02032,3,At-Risk Regulars,16,5730.0,37.0
+TP02141,3,At-Risk Regulars,18,3594.0,2.0
+TP00845,1,New & Low-Spend,15,1194.0,15.0
+TP01723,3,At-Risk Regulars,27,5676.0,21.0
+TP01557,0,Loyal High-Value,33,2988.0,9.0
+TP00441,3,At-Risk Regulars,28,3240.0,16.0
+TP01603,3,At-Risk Regulars,30,1740.0,23.0
+TP01701,0,Loyal High-Value,54,3995.0,8.0
+TP00464,1,New & Low-Spend,3,597.0,26.0
+TP01081,0,Loyal High-Value,37,1794.0,12.0
+TP01729,0,Loyal High-Value,48,2382.0,17.0
+TP02011,1,New & Low-Spend,8,2988.0,25.0
+TP00936,0,Loyal High-Value,56,4995.0,9.0
+TP02204,1,New & Low-Spend,12,2988.0,2.0
+TP01177,1,New & Low-Spend,12,4240.0,10.0
+TP01654,0,Loyal High-Value,36,3485.0,12.0
+TP00023,2,Dormant / Lapsed,0,0.0,999.0
+TP01201,1,New & Low-Spend,13,2694.0,16.0
+TP01611,0,Loyal High-Value,48,4794.0,10.0
+TP01885,1,New & Low-Spend,2,696.0,24.0
+TP02151,3,At-Risk Regulars,19,5088.0,22.0
+TP01328,0,Loyal High-Value,41,1797.0,14.0
+TP01422,0,Loyal High-Value,44,6288.0,15.0
+TP01675,0,Loyal High-Value,40,5240.0,1.0
+TP01697,1,New & Low-Spend,6,3594.0,18.0
+TP01379,1,New & Low-Spend,6,3282.0,18.0
+TP02129,3,At-Risk Regulars,26,5088.0,16.0
+TP02156,1,New & Low-Spend,3,744.0,16.0
+TP00317,0,Loyal High-Value,33,3888.0,25.0
+TP00777,0,Loyal High-Value,42,3888.0,20.0
+TP00152,0,Loyal High-Value,33,6582.0,7.0
+TP01700,3,At-Risk Regulars,31,1740.0,46.0
+TP01148,3,At-Risk Regulars,19,1488.0,24.0
+TP00204,0,Loyal High-Value,34,3240.0,10.0
+TP02055,3,At-Risk Regulars,16,1794.0,16.0
+TP01429,3,At-Risk Regulars,22,2382.0,9.0
+TP00514,3,At-Risk Regulars,27,1794.0,25.0
+TP00510,3,At-Risk Regulars,23,4794.0,11.0
+TP01663,3,At-Risk Regulars,12,5382.0,8.0
+TP01421,1,New & Low-Spend,4,3392.0,24.0
+TP01023,1,New & Low-Spend,6,2088.0,8.0
+TP01980,1,New & Low-Spend,14,2088.0,25.0
+TP00255,3,At-Risk Regulars,24,3240.0,5.0
+TP00207,3,At-Risk Regulars,30,6582.0,8.0
+TP01570,3,At-Risk Regulars,31,598.0,52.0
+TP01090,0,Loyal High-Value,40,2088.0,9.0
+TP00657,0,Loyal High-Value,41,6876.0,5.0
+TP01069,1,New & Low-Spend,2,599.0,39.0
+TP01397,3,At-Risk Regulars,25,1740.0,0.0
+TP00199,1,New & Low-Spend,1,498.0,7.0
+TP00801,0,Loyal High-Value,39,5382.0,4.0
+TP01628,0,Loyal High-Value,39,2088.0,11.0
+TP01545,3,At-Risk Regulars,27,1488.0,9.0
+TP00754,0,Loyal High-Value,50,2490.0,20.0
+TP01474,0,Loyal High-Value,43,1794.0,13.0
+TP01904,0,Loyal High-Value,41,4730.0,42.0
+TP01301,3,At-Risk Regulars,18,1794.0,1.0
+TP02153,2,Dormant / Lapsed,0,0.0,999.0
+TP00911,1,New & Low-Spend,3,1797.0,3.0
+TP02378,1,New & Low-Spend,1,348.0,17.0
+TP01483,0,Loyal High-Value,43,3888.0,21.0
+TP01167,0,Loyal High-Value,38,2245.0,32.0
+TP00909,3,At-Risk Regulars,27,946.0,147.0
+TP00945,3,At-Risk Regulars,15,5994.0,10.0
+TP01056,3,At-Risk Regulars,25,1392.0,3.0
+TP00613,1,New & Low-Spend,4,1392.0,12.0
+TP00879,1,New & Low-Spend,6,3594.0,4.0
+TP01950,3,At-Risk Regulars,16,1796.0,27.0
+TP01209,0,Loyal High-Value,55,4794.0,25.0
+TP00624,0,Loyal High-Value,44,1796.0,4.0
+TP00254,0,Loyal High-Value,56,2838.0,55.0
+TP00185,1,New & Low-Spend,10,1240.0,41.0
+TP01337,1,New & Low-Spend,7,2995.0,21.0
+TP00471,0,Loyal High-Value,34,3594.0,16.0
+TP01297,3,At-Risk Regulars,18,1992.0,8.0
+TP00902,1,New & Low-Spend,5,1392.0,15.0
+TP00310,0,Loyal High-Value,34,2694.0,15.0
+TP01489,1,New & Low-Spend,3,1797.0,24.0
+TP02297,3,At-Risk Regulars,31,2188.0,6.0
+TP00750,1,New & Low-Spend,1,498.0,18.0
+TP00832,3,At-Risk Regulars,15,2490.0,16.0
+TP00155,0,Loyal High-Value,40,2490.0,12.0
+TP01824,3,At-Risk Regulars,12,4584.0,7.0
+TP01568,3,At-Risk Regulars,18,2396.0,27.0
+TP01463,1,New & Low-Spend,4,1196.0,16.0
+TP01027,3,At-Risk Regulars,30,995.0,12.0
+TP01984,0,Loyal High-Value,46,4794.0,15.0
+TP01220,3,At-Risk Regulars,26,2988.0,14.0
+TP01082,3,At-Risk Regulars,26,3282.0,5.0
+TP00455,1,New & Low-Spend,10,1392.0,9.0
+TP00953,0,Loyal High-Value,40,3196.0,0.0
+TP01985,1,New & Low-Spend,11,1740.0,20.0
+TP01276,1,New & Low-Spend,4,598.0,25.0
+TP01941,1,New & Low-Spend,14,1794.0,18.0
+TP02248,3,At-Risk Regulars,13,4192.0,17.0
+TP00560,1,New & Low-Spend,7,2382.0,13.0
+TP00947,0,Loyal High-Value,35,1196.0,10.0
+TP00428,3,At-Risk Regulars,20,1194.0,27.0
+TP00666,1,New & Low-Spend,14,1598.0,80.0
+TP00107,0,Loyal High-Value,38,2088.0,13.0
+TP01585,1,New & Low-Spend,2,696.0,2.0
+TP01036,0,Loyal High-Value,39,3282.0,14.0
+TP02258,1,New & Low-Spend,6,2088.0,3.0
+TP01634,2,Dormant / Lapsed,0,0.0,999.0
+TP01233,1,New & Low-Spend,6,3594.0,21.0
+TP01650,0,Loyal High-Value,41,3282.0,16.0
+TP00490,2,Dormant / Lapsed,0,0.0,999.0
+TP01964,3,At-Risk Regulars,29,3485.0,22.0
+TP00781,2,Dormant / Lapsed,0,0.0,999.0
+TP01661,3,At-Risk Regulars,22,2694.0,27.0
+TP00413,3,At-Risk Regulars,25,2088.0,10.0
+TP01946,1,New & Low-Spend,6,1740.0,11.0
+TP02255,1,New & Low-Spend,4,1992.0,7.0
+TP00908,3,At-Risk Regulars,18,3995.0,4.0
+TP00634,0,Loyal High-Value,59,3282.0,18.0
+TP00617,3,At-Risk Regulars,29,2490.0,18.0
+TP00477,3,At-Risk Regulars,30,1196.0,22.0
+TP01869,1,New & Low-Spend,14,2088.0,2.0
+TP01794,1,New & Low-Spend,11,1992.0,6.0
+TP01958,1,New & Low-Spend,12,1985.0,9.0
+TP01295,0,Loyal High-Value,38,1196.0,27.0
+TP00655,1,New & Low-Spend,1,848.0,27.0
+TP00796,3,At-Risk Regulars,20,5088.0,27.0
+TP02338,3,At-Risk Regulars,26,1740.0,24.0
+TP01571,2,Dormant / Lapsed,0,0.0,999.0
+TP01802,1,New & Low-Spend,4,1347.0,39.0
+TP02205,3,At-Risk Regulars,20,1488.0,7.0
+TP01606,3,At-Risk Regulars,15,6876.0,13.0
+TP01834,0,Loyal High-Value,33,3282.0,26.0
+TP00446,1,New & Low-Spend,12,2735.0,8.0
+TP01139,3,At-Risk Regulars,29,3594.0,16.0
+TP01456,3,At-Risk Regulars,23,3995.0,12.0
+TP01862,1,New & Low-Spend,5,2995.0,25.0
+TP01140,1,New & Low-Spend,8,1794.0,3.0
+TP00800,1,New & Low-Spend,5,1796.0,32.0
+TP02112,1,New & Low-Spend,11,1495.0,3.0
+TP00620,3,At-Risk Regulars,20,796.0,12.0
+TP01614,1,New & Low-Spend,3,897.0,12.0
+TP01919,1,New & Low-Spend,11,2988.0,26.0
+TP00019,0,Loyal High-Value,34,3594.0,2.0
+TP00645,2,Dormant / Lapsed,0,0.0,999.0
+TP01962,1,New & Low-Spend,3,996.0,4.0
+TP01358,1,New & Low-Spend,5,796.0,7.0
+TP00177,1,New & Low-Spend,12,1794.0,5.0
+TP01434,2,Dormant / Lapsed,0,0.0,999.0
+TP01214,1,New & Low-Spend,11,1985.0,5.0
+TP01621,0,Loyal High-Value,36,3485.0,42.0
+TP00136,1,New & Low-Spend,6,2988.0,2.0
+TP00710,3,At-Risk Regulars,25,1194.0,12.0
+TP00192,0,Loyal High-Value,38,995.0,27.0
+TP02216,3,At-Risk Regulars,25,5240.0,27.0
+TP01146,3,At-Risk Regulars,13,5382.0,8.0
+TP02226,1,New & Low-Spend,7,3594.0,8.0
+TP01932,3,At-Risk Regulars,29,1495.0,22.0
+TP00473,1,New & Low-Spend,5,1392.0,4.0
+TP00782,1,New & Low-Spend,5,796.0,14.0
+TP01684,0,Loyal High-Value,37,1794.0,16.0
+TP01158,1,New & Low-Spend,2,498.0,2.0
+TP00550,3,At-Risk Regulars,20,5382.0,17.0
+TP01772,0,Loyal High-Value,46,3282.0,11.0
+TP02091,3,At-Risk Regulars,24,5088.0,3.0
+TP01366,1,New & Low-Spend,10,2995.0,27.0
+TP00963,0,Loyal High-Value,36,2088.0,16.0
+TP00625,0,Loyal High-Value,40,2694.0,23.0
+TP00059,0,Loyal High-Value,41,2995.0,5.0
+TP01430,0,Loyal High-Value,33,3995.0,23.0
+TP01717,0,Loyal High-Value,34,2088.0,13.0
+TP01487,1,New & Low-Spend,14,1794.0,18.0
+TP00126,0,Loyal High-Value,60,6876.0,7.0
+TP00850,0,Loyal High-Value,34,2988.0,3.0
+TP01630,1,New & Low-Spend,15,1495.0,32.0
+TP00216,0,Loyal High-Value,38,1194.0,21.0
+TP01260,2,Dormant / Lapsed,1,0.0,999.0
+TP00253,0,Loyal High-Value,40,3282.0,25.0
+TP00175,1,New & Low-Spend,5,4240.0,4.0
+TP00381,0,Loyal High-Value,38,1488.0,6.0
+TP01151,1,New & Low-Spend,13,1392.0,19.0
+TP01331,3,At-Risk Regulars,27,2088.0,26.0
+TP00565,1,New & Low-Spend,3,897.0,7.0
+TP01431,1,New & Low-Spend,12,2490.0,5.0
+TP02399,3,At-Risk Regulars,31,1240.0,20.0
+TP00054,2,Dormant / Lapsed,0,0.0,999.0
+TP00290,1,New & Low-Spend,7,1196.0,51.0
+TP01235,1,New & Low-Spend,6,2995.0,22.0
+TP00470,0,Loyal High-Value,51,3392.0,68.0
+TP00101,1,New & Low-Spend,13,2088.0,14.0
+TP01020,0,Loyal High-Value,42,5088.0,16.0
+TP00913,1,New & Low-Spend,9,2694.0,22.0
+TP00407,1,New & Low-Spend,4,1992.0,4.0
+TP00732,0,Loyal High-Value,45,1782.0,14.0
+TP02386,0,Loyal High-Value,38,4485.0,18.0
+TP01242,3,At-Risk Regulars,26,1794.0,23.0
+TP01195,3,At-Risk Regulars,14,3888.0,7.0
+TP01362,3,At-Risk Regulars,29,1794.0,24.0
+TP01798,0,Loyal High-Value,55,3196.0,49.0
+TP00104,1,New & Low-Spend,8,995.0,26.0
+TP01265,1,New & Low-Spend,4,1992.0,12.0
+TP01154,0,Loyal High-Value,34,2088.0,20.0
+TP00653,1,New & Low-Spend,1,599.0,4.0
+TP01560,3,At-Risk Regulars,17,1392.0,43.0
+TP02111,1,New & Low-Spend,12,995.0,14.0
+TP01517,3,At-Risk Regulars,17,4182.0,23.0
+TP01348,1,New & Low-Spend,16,995.0,5.0
+TP00599,1,New & Low-Spend,4,1044.0,16.0
+TP00786,3,At-Risk Regulars,23,3594.0,25.0
+TP02235,3,At-Risk Regulars,17,1794.0,15.0
+TP01402,0,Loyal High-Value,44,3594.0,21.0
+TP00694,1,New & Low-Spend,5,1495.0,11.0
+TP01246,3,At-Risk Regulars,26,3995.0,3.0
+TP01041,3,At-Risk Regulars,25,1495.0,25.0
+TP00205,3,At-Risk Regulars,19,3240.0,4.0
+TP01380,3,At-Risk Regulars,29,2382.0,5.0
+TP01168,3,At-Risk Regulars,31,796.0,19.0
+TP00912,0,Loyal High-Value,35,3730.0,9.0
+TP01758,0,Loyal High-Value,46,4995.0,12.0
+TP00040,0,Loyal High-Value,43,3485.0,41.0
+TP00048,3,At-Risk Regulars,24,1495.0,10.0
+TP00274,3,At-Risk Regulars,22,4794.0,5.0
+TP00147,0,Loyal High-Value,37,3888.0,6.0
+TP00367,1,New & Low-Spend,6,3888.0,3.0
+TP00866,1,New & Low-Spend,4,1392.0,4.0
+TP00051,3,At-Risk Regulars,26,2694.0,20.0
+TP01583,1,New & Low-Spend,5,1392.0,11.0
+TP02296,1,New & Low-Spend,4,2592.0,16.0
+TP00572,1,New & Low-Spend,9,2088.0,14.0
+TP00214,3,At-Risk Regulars,27,5994.0,16.0
+TP00236,1,New & Low-Spend,7,1194.0,11.0
+TP01221,3,At-Risk Regulars,29,2788.0,3.0
+TP01601,1,New & Low-Spend,2,648.0,49.0
+TP00110,3,At-Risk Regulars,31,3995.0,5.0
+TP00060,3,At-Risk Regulars,32,1488.0,21.0
+TP01321,1,New & Low-Spend,9,4388.0,38.0
+TP02337,1,New & Low-Spend,2,996.0,5.0
+TP00593,1,New & Low-Spend,6,6288.0,10.0
+TP00481,0,Loyal High-Value,54,4485.0,25.0
+TP00851,1,New & Low-Spend,8,2995.0,17.0
+TP02318,0,Loyal High-Value,32,5676.0,20.0
+TP01147,3,At-Risk Regulars,24,2245.0,23.0
+TP01490,1,New & Low-Spend,5,898.0,17.0
+TP01253,3,At-Risk Regulars,19,6876.0,27.0
+TP00515,0,Loyal High-Value,35,3282.0,26.0
+TP00872,0,Loyal High-Value,60,6582.0,18.0
+TP02024,3,At-Risk Regulars,31,4794.0,4.0
+TP02188,1,New & Low-Spend,13,1392.0,6.0
+TP01830,3,At-Risk Regulars,14,3594.0,21.0
+TP00733,1,New & Low-Spend,3,1944.0,2.0
+TP02384,0,Loyal High-Value,34,995.0,3.0
+TP00433,1,New & Low-Spend,6,1796.0,66.0
+TP01577,3,At-Risk Regulars,15,2592.0,15.0
+TP00354,3,At-Risk Regulars,23,2995.0,18.0
+TP01461,1,New & Low-Spend,8,3995.0,4.0
+TP01864,0,Loyal High-Value,42,4388.0,16.0
+TP01026,0,Loyal High-Value,59,4240.0,18.0
+TP01757,3,At-Risk Regulars,31,1194.0,27.0
+TP00309,1,New & Low-Spend,6,2592.0,11.0
+TP01142,3,At-Risk Regulars,28,2490.0,12.0
+TP00292,1,New & Low-Spend,10,1194.0,6.0
+TP01894,3,At-Risk Regulars,23,2088.0,1.0
+TP00569,3,At-Risk Regulars,16,2245.0,3.0
+TP00074,3,At-Risk Regulars,15,6876.0,6.0
+TP02198,0,Loyal High-Value,37,1794.0,5.0
+TP00212,0,Loyal High-Value,47,2988.0,9.0
+TP02080,3,At-Risk Regulars,28,5088.0,4.0
+TP02185,1,New & Low-Spend,1,498.0,17.0
+TP01098,0,Loyal High-Value,32,4182.0,20.0
+TP00767,0,Loyal High-Value,40,1488.0,26.0
+TP01616,0,Loyal High-Value,36,2088.0,20.0
+TP00986,2,Dormant / Lapsed,0,0.0,999.0
+TP00540,1,New & Low-Spend,5,5240.0,4.0
+TP01689,3,At-Risk Regulars,31,1240.0,9.0
+TP00295,1,New & Low-Spend,5,1740.0,22.0
+TP00692,1,New & Low-Spend,7,4182.0,4.0
+TP00789,0,Loyal High-Value,50,5088.0,27.0
+TP00361,0,Loyal High-Value,39,995.0,9.0
+TP00991,1,New & Low-Spend,7,1992.0,27.0
+TP01217,1,New & Low-Spend,4,1196.0,1.0
+TP00890,3,At-Risk Regulars,25,1794.0,5.0
+TP00829,1,New & Low-Spend,6,1796.0,45.0
+TP01335,0,Loyal High-Value,43,2396.0,21.0
+TP01805,3,At-Risk Regulars,20,2735.0,11.0
+TP00820,0,Loyal High-Value,40,2995.0,10.0
+TP00723,0,Loyal High-Value,41,3485.0,13.0
+TP02272,0,Loyal High-Value,35,2995.0,8.0
+TP00705,0,Loyal High-Value,36,2735.0,2.0
+TP02136,1,New & Low-Spend,5,3240.0,20.0
+TP00883,0,Loyal High-Value,48,1696.0,83.0
+TP00828,1,New & Low-Spend,8,1992.0,25.0
+TP00086,3,At-Risk Regulars,16,1782.0,8.0
+TP00345,0,Loyal High-Value,58,5382.0,21.0
+TP00364,3,At-Risk Regulars,14,3995.0,18.0
+TP02108,1,New & Low-Spend,11,2088.0,7.0
+TP00444,3,At-Risk Regulars,20,2988.0,12.0
+TP00492,0,Loyal High-Value,49,4476.0,14.0
+TP01521,3,At-Risk Regulars,20,2490.0,5.0
+TP01660,1,New & Low-Spend,10,1488.0,24.0
+TP00069,3,At-Risk Regulars,19,3594.0,5.0
+TP00149,1,New & Low-Spend,14,2245.0,9.0
+TP00772,3,At-Risk Regulars,26,1240.0,20.0
+TP02174,0,Loyal High-Value,35,1488.0,11.0
+TP00469,1,New & Low-Spend,1,449.0,14.0
+TP01406,1,New & Low-Spend,6,2988.0,25.0
+TP02366,0,Loyal High-Value,39,2735.0,15.0
+TP01508,3,At-Risk Regulars,29,5088.0,9.0
+TP00792,1,New & Low-Spend,8,1797.0,52.0
+TP02238,3,At-Risk Regulars,31,4485.0,5.0
+TP00479,3,At-Risk Regulars,31,2592.0,18.0
+TP02256,1,New & Low-Spend,6,5382.0,21.0
+TP02250,0,Loyal High-Value,40,1240.0,7.0
+TP00596,1,New & Low-Spend,13,2245.0,22.0
+TP01554,0,Loyal High-Value,48,2995.0,9.0
+TP02232,0,Loyal High-Value,59,6876.0,9.0
+TP00027,0,Loyal High-Value,38,3240.0,26.0
+TP00525,3,At-Risk Regulars,28,4182.0,23.0
+TP00639,0,Loyal High-Value,36,4485.0,14.0
+TP01939,1,New & Low-Spend,3,449.0,41.0
+TP00050,0,Loyal High-Value,36,3594.0,27.0
+TP00967,0,Loyal High-Value,43,3282.0,3.0
+TP01681,3,At-Risk Regulars,23,992.0,17.0
+TP00232,3,At-Risk Regulars,24,4182.0,7.0
+TP00608,0,Loyal High-Value,55,4192.0,85.0
+TP00443,1,New & Low-Spend,5,796.0,55.0
+TP02352,3,At-Risk Regulars,17,2088.0,9.0
+TP02347,3,At-Risk Regulars,21,1495.0,16.0
+TP01291,1,New & Low-Spend,10,3282.0,4.0
+TP01363,0,Loyal High-Value,38,2988.0,26.0
+TP01007,0,Loyal High-Value,47,4182.0,4.0
+TP01309,0,Loyal High-Value,48,3576.0,18.0
+TP00371,1,New & Low-Spend,6,995.0,9.0
+TP01887,0,Loyal High-Value,48,3392.0,52.0
+TP01338,3,At-Risk Regulars,23,4485.0,44.0
+TP01188,2,Dormant / Lapsed,1,0.0,999.0
+TP01342,1,New & Low-Spend,11,2382.0,26.0
+TP00830,1,New & Low-Spend,1,299.0,22.0
+TP01928,1,New & Low-Spend,6,2995.0,12.0
+TP01954,3,At-Risk Regulars,16,2490.0,23.0
+TP01106,1,New & Low-Spend,5,3196.0,9.0
+TP00448,3,At-Risk Regulars,23,3594.0,24.0
+TP01788,0,Loyal High-Value,37,6288.0,5.0
+TP00770,0,Loyal High-Value,40,3144.0,25.0
+TP00712,1,New & Low-Spend,6,1740.0,18.0
+TP00215,3,At-Risk Regulars,23,1985.0,25.0
+TP01330,3,At-Risk Regulars,27,1240.0,27.0
+TP01231,3,At-Risk Regulars,19,2088.0,2.0
+TP01436,1,New & Low-Spend,4,796.0,27.0
+TP00062,1,New & Low-Spend,1,449.0,18.0
+TP00662,0,Loyal High-Value,40,6876.0,8.0
+TP02370,1,New & Low-Spend,8,1347.0,19.0
+TP00672,0,Loyal High-Value,43,5730.0,23.0
+TP00495,0,Loyal High-Value,44,2694.0,12.0
+TP00096,0,Loyal High-Value,32,3594.0,3.0
+TP01194,1,New & Low-Spend,9,3888.0,15.0
+TP01204,0,Loyal High-Value,36,2988.0,12.0
+TP00825,3,At-Risk Regulars,19,1194.0,7.0
+TP01598,1,New & Low-Spend,8,2245.0,24.0
+TP00635,2,Dormant / Lapsed,2,0.0,999.0
+TP00794,1,New & Low-Spend,2,1598.0,4.0
+TP01658,3,At-Risk Regulars,21,1740.0,37.0
+TP00858,1,New & Low-Spend,14,1191.0,46.0
+TP01239,1,New & Low-Spend,14,1240.0,17.0
+TP02094,0,Loyal High-Value,40,2694.0,20.0
+TP01460,1,New & Low-Spend,6,4995.0,5.0
+TP00584,0,Loyal High-Value,55,4240.0,1.0
+TP00748,3,At-Risk Regulars,18,3995.0,19.0
+TP02215,3,At-Risk Regulars,18,3282.0,19.0
+TP00860,0,Loyal High-Value,48,5240.0,15.0
+TP02038,0,Loyal High-Value,34,2988.0,8.0
+TP00373,0,Loyal High-Value,41,2694.0,9.0
+TP01454,1,New & Low-Spend,2,598.0,11.0
+TP00123,1,New & Low-Spend,15,1740.0,25.0
+TP01592,3,At-Risk Regulars,16,1495.0,25.0
+TP02331,3,At-Risk Regulars,13,3392.0,21.0
+TP02115,1,New & Low-Spend,2,2096.0,11.0
+TP02008,0,Loyal High-Value,42,1495.0,26.0
+TP02132,1,New & Low-Spend,14,1194.0,24.0
+TP01551,3,At-Risk Regulars,19,4794.0,14.0
+TP00899,2,Dormant / Lapsed,0,0.0,999.0
+TP00156,0,Loyal High-Value,33,3888.0,10.0
+TP01289,1,New & Low-Spend,9,3594.0,22.0
+TP01849,1,New & Low-Spend,12,995.0,6.0
+TP01549,1,New & Low-Spend,2,898.0,6.0
+TP00263,1,New & Low-Spend,4,1044.0,52.0
+TP01965,3,At-Risk Regulars,27,6876.0,24.0
+TP01541,0,Loyal High-Value,55,5382.0,19.0
+TP00578,1,New & Low-Spend,6,2088.0,6.0
+TP00587,1,New & Low-Spend,11,1194.0,25.0
+TP01721,3,At-Risk Regulars,21,6582.0,2.0
+TP02083,3,At-Risk Regulars,22,1495.0,3.0
+TP00112,0,Loyal High-Value,40,1392.0,18.0
+TP00684,1,New & Low-Spend,4,1992.0,3.0
+TP01189,3,At-Risk Regulars,18,1794.0,26.0
+TP00614,3,At-Risk Regulars,30,796.0,23.0
+TP01491,0,Loyal High-Value,38,5088.0,4.0
+TP01010,0,Loyal High-Value,40,3888.0,12.0
+TP02172,1,New & Low-Spend,4,1392.0,4.0
+TP00978,3,At-Risk Regulars,22,1794.0,15.0
+TP00387,3,At-Risk Regulars,25,946.0,20.0
+TP00167,1,New & Low-Spend,2,496.0,14.0
+TP00286,3,At-Risk Regulars,23,597.0,49.0
+TP00971,3,At-Risk Regulars,27,995.0,21.0
+TP01840,1,New & Low-Spend,8,3282.0,26.0
+TP01160,0,Loyal High-Value,48,3282.0,11.0
+TP00982,3,At-Risk Regulars,29,4388.0,34.0
+TP00685,3,At-Risk Regulars,30,3485.0,7.0
+TP01629,2,Dormant / Lapsed,0,0.0,999.0
+TP00414,1,New & Low-Spend,3,696.0,24.0
+TP00085,0,Loyal High-Value,42,3291.0,112.0
+TP00935,1,New & Low-Spend,15,796.0,31.0
+TP01163,0,Loyal High-Value,38,1794.0,12.0
+TP00045,1,New & Low-Spend,4,1796.0,10.0
+TP02043,1,New & Low-Spend,1,799.0,26.0
+TP00686,1,New & Low-Spend,3,597.0,14.0
+TP02014,0,Loyal High-Value,41,3485.0,48.0
+TP01622,3,At-Risk Regulars,23,2694.0,16.0
+TP00764,0,Loyal High-Value,51,3576.0,9.0
+TP00402,1,New & Low-Spend,15,1641.0,18.0
+TP01877,0,Loyal High-Value,43,1740.0,8.0
+TP01671,0,Loyal High-Value,39,5994.0,6.0
+TP02207,3,At-Risk Regulars,17,2735.0,17.0
+TP01279,1,New & Low-Spend,11,3240.0,36.0
+TP01313,3,At-Risk Regulars,24,1240.0,4.0
+TP02182,1,New & Low-Spend,3,598.0,20.0
+TP01737,1,New & Low-Spend,6,3888.0,3.0
+TP00063,0,Loyal High-Value,54,5730.0,6.0
+TP01725,0,Loyal High-Value,34,1392.0,26.0
+TP00462,0,Loyal High-Value,33,5382.0,7.0
+TP00089,3,At-Risk Regulars,26,5088.0,23.0
+TP02313,0,Loyal High-Value,41,3282.0,12.0
+TP01944,1,New & Low-Spend,1,449.0,7.0
+TP01884,0,Loyal High-Value,47,3888.0,5.0
+TP01784,3,At-Risk Regulars,13,4730.0,15.0
+TP00390,1,New & Low-Spend,6,995.0,22.0
+TP01633,0,Loyal High-Value,42,2995.0,21.0
+TP02169,3,At-Risk Regulars,29,2245.0,53.0
+TP00987,3,At-Risk Regulars,29,3888.0,3.0
+TP00187,1,New & Low-Spend,5,2490.0,20.0
+TP02362,3,At-Risk Regulars,24,4485.0,25.0
+TP00681,3,At-Risk Regulars,29,2694.0,13.0
+TP01089,0,Loyal High-Value,40,2735.0,41.0
+TP00714,1,New & Low-Spend,1,449.0,27.0
+TP01157,0,Loyal High-Value,36,3240.0,37.0
+TP02345,1,New & Low-Spend,5,1740.0,10.0
+TP00178,0,Loyal High-Value,36,2694.0,27.0
+TP02101,1,New & Low-Spend,5,1740.0,3.0
+TP01668,0,Loyal High-Value,45,2694.0,5.0
+TP01608,0,Loyal High-Value,39,4794.0,17.0
+TP02056,0,Loyal High-Value,36,4794.0,27.0
+TP01870,1,New & Low-Spend,13,1740.0,15.0
+TP00337,1,New & Low-Spend,10,2988.0,21.0
+TP01241,1,New & Low-Spend,12,3995.0,19.0
+TP01719,3,At-Risk Regulars,19,1488.0,16.0
+TP00219,3,At-Risk Regulars,31,5994.0,7.0
+TP00142,0,Loyal High-Value,50,4182.0,9.0
+TP01079,0,Loyal High-Value,39,1794.0,10.0
+TP01997,0,Loyal High-Value,45,2088.0,7.0
+TP00776,3,At-Risk Regulars,26,3282.0,24.0
+TP02161,0,Loyal High-Value,35,3240.0,5.0
+TP00580,1,New & Low-Spend,9,1488.0,13.0
+TP01733,3,At-Risk Regulars,27,995.0,19.0
+TP01753,3,At-Risk Regulars,29,4730.0,3.0
+TP01536,0,Loyal High-Value,38,2490.0,19.0
+TP00523,0,Loyal High-Value,33,1740.0,25.0
+TP00224,1,New & Low-Spend,11,3594.0,21.0
+TP02099,1,New & Low-Spend,9,2245.0,11.0
+TP00308,0,Loyal High-Value,35,992.0,55.0
+TP01435,0,Loyal High-Value,39,2088.0,10.0
+TP01302,3,At-Risk Regulars,21,4995.0,6.0
+TP00314,3,At-Risk Regulars,18,3888.0,11.0
+TP00701,1,New & Low-Spend,1,248.0,16.0
+TP01285,3,At-Risk Regulars,26,1194.0,4.0
+TP00824,0,Loyal High-Value,38,4182.0,2.0
+TP02326,1,New & Low-Spend,4,796.0,10.0
+TP01156,1,New & Low-Spend,6,5088.0,11.0
+TP01580,0,Loyal High-Value,37,5088.0,13.0
+TP01615,0,Loyal High-Value,40,4240.0,16.0
+TP02346,0,Loyal High-Value,52,1696.0,96.0
+TP01013,3,At-Risk Regulars,25,2988.0,16.0
+TP01050,3,At-Risk Regulars,18,1794.0,24.0
+TP00359,0,Loyal High-Value,36,4240.0,17.0
+TP00610,1,New & Low-Spend,2,898.0,1.0
+TP01040,3,At-Risk Regulars,19,2694.0,9.0
+TP02270,3,At-Risk Regulars,16,3594.0,2.0
+TP01991,3,At-Risk Regulars,21,1495.0,23.0
+TP00644,2,Dormant / Lapsed,0,0.0,999.0
+TP00121,1,New & Low-Spend,7,2995.0,22.0
+TP02067,3,At-Risk Regulars,28,2490.0,18.0
+TP01021,1,New & Low-Spend,7,1488.0,24.0
+TP02189,3,At-Risk Regulars,17,995.0,36.0
+TP01303,1,New & Low-Spend,6,2988.0,25.0
+TP01087,1,New & Low-Spend,3,744.0,11.0
+TP00582,1,New & Low-Spend,5,1740.0,22.0
+TP01977,1,New & Low-Spend,7,5382.0,17.0
+TP00323,0,Loyal High-Value,47,5088.0,9.0
+TP01452,3,At-Risk Regulars,18,6582.0,6.0
+TP00328,3,At-Risk Regulars,16,3392.0,1.0
+TP01049,0,Loyal High-Value,42,2995.0,16.0
+TP00197,3,At-Risk Regulars,28,4240.0,22.0
+TP00839,0,Loyal High-Value,34,2995.0,24.0
+TP02100,0,Loyal High-Value,33,2838.0,6.0
+TP00537,0,Loyal High-Value,53,3784.0,2.0
+TP02237,1,New & Low-Spend,8,2988.0,6.0
+TP01673,0,Loyal High-Value,44,5676.0,5.0
+TP00159,1,New & Low-Spend,5,1740.0,15.0
+TP01035,1,New & Low-Spend,4,2592.0,12.0
+TP01428,3,At-Risk Regulars,23,4485.0,21.0
+TP00746,3,At-Risk Regulars,26,2088.0,17.0
+TP00889,1,New & Low-Spend,3,2544.0,27.0
+TP01610,1,New & Low-Spend,8,2088.0,4.0
+TP01886,3,At-Risk Regulars,28,3594.0,5.0
+TP01787,3,At-Risk Regulars,27,5676.0,21.0
+TP01558,1,New & Low-Spend,5,1495.0,9.0
+TP02247,0,Loyal High-Value,39,2490.0,49.0
+TP01796,3,At-Risk Regulars,27,5240.0,22.0
+TP01895,0,Loyal High-Value,57,5676.0,6.0
+TP01134,2,Dormant / Lapsed,0,0.0,999.0
+TP00009,1,New & Low-Spend,13,2988.0,18.0
+TP00854,1,New & Low-Spend,3,1044.0,9.0
+TP00259,3,At-Risk Regulars,31,1488.0,27.0
+TP00264,1,New & Low-Spend,9,1740.0,15.0
+TP01203,0,Loyal High-Value,52,5676.0,24.0
+TP01982,3,At-Risk Regulars,21,4182.0,26.0
+TP02074,0,Loyal High-Value,40,1796.0,25.0
+TP01486,2,Dormant / Lapsed,0,0.0,999.0
+TP02041,0,Loyal High-Value,37,5240.0,26.0
+TP01815,1,New & Low-Spend,6,1488.0,26.0
+TP01800,0,Loyal High-Value,36,2735.0,20.0
+TP02236,1,New & Low-Spend,5,1196.0,44.0
+TP01107,3,At-Risk Regulars,21,1495.0,9.0
+TP00852,3,At-Risk Regulars,15,4794.0,9.0
+TP00964,1,New & Low-Spend,6,1796.0,3.0
+TP00711,1,New & Low-Spend,4,597.0,33.0
+TP00201,1,New & Low-Spend,5,1992.0,4.0
+TP00959,0,Loyal High-Value,34,4388.0,43.0
+TP00057,1,New & Low-Spend,3,1044.0,16.0
+TP00677,1,New & Low-Spend,14,1794.0,11.0
+TP00353,1,New & Low-Spend,14,2188.0,38.0
+TP01968,0,Loyal High-Value,56,3594.0,2.0
+TP00576,0,Loyal High-Value,39,5382.0,24.0
+TP00707,1,New & Low-Spend,2,598.0,15.0
+TP02199,3,At-Risk Regulars,24,1044.0,20.0
+TP01871,0,Loyal High-Value,44,5240.0,40.0
+TP02029,2,Dormant / Lapsed,0,0.0,999.0
+TP02192,0,Loyal High-Value,33,1194.0,3.0
+TP00203,3,At-Risk Regulars,25,1794.0,12.0
+TP01392,3,At-Risk Regulars,21,3594.0,18.0
+TP02208,0,Loyal High-Value,49,5240.0,20.0
+TP01893,1,New & Low-Spend,6,6288.0,25.0
+TP00566,0,Loyal High-Value,47,5994.0,14.0
+TP02122,3,At-Risk Regulars,27,4794.0,13.0
+TP00312,0,Loyal High-Value,40,1194.0,15.0
+TP00028,1,New & Low-Spend,14,1240.0,35.0
+TP00168,3,At-Risk Regulars,19,4794.0,3.0

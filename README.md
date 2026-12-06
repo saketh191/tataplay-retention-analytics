@@ -1,17 +1,14 @@
-# Tata Play Retention Analytics
+# Tata Play Subscriber Retention & Support Copilot
 
-An offline, reproducible Python pipeline for synthetic Tata Play subscriber data. It cleans source files into SQLite, trains a churn model, segments subscribers, prioritizes expected revenue at risk, and evaluates ticket and policy-support workflows using the local deterministic mock in `mock_llm.py`. No hosted LLM, API key, or network access is required.
+## Overview
 
-All generated subscribers, transactions, tickets, and policy documents are fictional.
+An offline, reproducible Python project that uses fictional Tata Play subscriber data to clean and query records, predict churn, create behavioral segments, rank retention priorities, and evaluate a deterministic ticket and policy-support copilot. It requires no API key or network connection. The supplied `generate_data.py` and `mock_llm.py` files are included unmodified.
 
-## Requirements
+The generated snapshot is dated March 31, 2026. Data and policies are synthetic; results are a capstone demonstration, not production guidance.
 
-- Python 3.10 or later
-- Dependencies pinned in `requirements.txt`
+## Reproduce
 
-## Reproduce the pipeline
-
-Run these commands from the repository root:
+Run these commands from the repository root in PowerShell with Python 3.10 or later:
 
 ```powershell
 python -m venv .venv
@@ -21,65 +18,44 @@ python generate_data.py
 python -m src.part_a
 python -m src.part_b
 python -m src.part_c
-python -m src.part_d
+python copilot.py
 ```
 
-The data generator has a fixed random seed. Each pipeline stage uses fixed model and split seeds, and the mock LLM is deterministic. Run the stages in order; Part D needs the priority output from Part C.
+The generator and model use fixed random seeds (`42`). Run the stages in order: Part B needs Part A's clean CSVs, Part C needs Part B's model, and Part D needs Part C's priority file. The required baseline outputs are committed under `outputs/`; rerunning the commands regenerates them. Raw and cleaned CSVs, policy text, and the SQLite database are generated locally and ignored by Git.
 
-## Repository layout
+## Part A
 
-```text
-generate_data.py               Creates synthetic raw CSVs and policy documents
-mock_llm.py                    Provided offline mock; left unmodified
-src/
-  part_a.py                     Data cleaning, SQLite ingestion, SQL runner
-  part_b.py                     Recharge features and churn model
-  part_c.py                     Behavioral clustering and retention priority
-  part_d.py                     Ticket NLP, policy retrieval evaluation, briefs
-sql/queries.sql                 Part A analytical queries
-data/raw/                       Generated input CSVs (git-ignored)
-data/clean/                     Cleaned CSVs (git-ignored)
-data/policies/                  Generated policy text (git-ignored)
-data/tataplay.db                SQLite database (git-ignored)
-outputs/                        Model, scores, segments, and copilot outputs (git-ignored)
-```
+`generate_data.py` creates synthetic source data, tickets, and policy documents. Part A normalizes the source data, removes duplicate subscriber and recharge IDs, loads three tables into SQLite, and runs the queries in `sql/queries.sql`.
 
-The starter mock in this checkout is named `mock_llm.py` and exposes a `post`-compatible interface; Part D uses that interface directly. It is not renamed or modified.
+The reproducible run generates 2,415 subscriber source rows (including 15 duplicates), 13,055 raw recharge rows, and 150 tickets. After cleaning and matching recharges to subscribers, the database contains 2,400 subscribers, 12,985 recharges, and 6 plans. The snapshot label has 514 churned subscribers (21.42%) and 1,886 active subscribers (78.58%).
 
-## Pipeline outputs
+## Part B
 
-### Part A — clean data and SQL
+Part B builds five features from tenure and successful-recharge history: tenure months, successful recharge count, total spend, average recharge, and recency in days. It trains a 150-tree Random Forest with maximum depth 8, using a stratified 80/20 train/test split and random seed `42`. Churn labels and next-cycle recharge value are excluded from model features.
 
-Creates `data/clean/subscribers.csv`, `recharges.csv`, and `plans.csv`, then loads matching tables into `data/tataplay.db` and prints results for `sql/queries.sql`. Cleaning removes duplicate source IDs, normalizes city/payment/auto-renew values, handles invalid ages, parses recharge amounts and dates, and excludes recharge records without a matching subscriber.
+On the 480-subscriber holdout, the committed `outputs/churn_metrics.csv` reports ROC-AUC **0.7311**, F1 **0.4538**, precision **0.4000**, and recall **0.5243**. `outputs/churn_model.joblib` and `outputs/test_scores.csv` contain the fitted model and per-subscriber test predictions.
 
-Recharge rows are associated with each subscriber's plan at the generated snapshot because the synthetic recharge source does not contain historical plan IDs. The SQL revenue-by-plan result is therefore grouped by current plan, not historical plan-at-transaction-time.
+## Part C
 
-### Part B — churn model
+Part C uses K-Means with 4 clusters over standardized tenure, log-transformed successful-recharge spend, and recency. Cluster labels are assigned from each cluster's observed profile. The 2,400 subscribers are grouped as follows:
 
-Trains a seeded Random Forest using tenure, successful-recharge count and spend, average successful recharge, and recency. The churn label and post-snapshot recharge value are not model features.
+- At-Risk Regulars: 833
+- Dormant / Lapsed: 76
+- Loyal High-Value: 726
+- New & Low-Spend: 765
 
-- `outputs/churn_model.joblib`
-- `outputs/test_scores.csv`
-- `outputs/churn_metrics.csv` (ROC-AUC, F1, precision, and recall)
+Expected annual revenue at risk is estimated as churn probability × average successful recharge × 12. Both churn-risk bands and expected-loss priority tiers are relative thirds of this cohort: 800 subscribers each in Low, Medium, and High. They are not calibrated business thresholds. `segments.csv` and `retention_priority.csv` hold the records.
 
-### Part C — segmentation and prioritization
+## Part D
 
-Creates four K-Means behavioral clusters from tenure, log-transformed successful-recharge spend, and recency. Cluster business labels are assigned from each cluster's profile rather than assuming K-Means cluster IDs have a fixed meaning.
+Part D classifies 150 synthetic tickets, extracts structured fields, retrieves policy documents, evaluates answers against 16 questions, and writes briefs for the 25 highest expected-loss subscribers. The deterministic mock classified 145 of 150 tickets correctly (96.67%); 4 ticket extractions are explicitly marked unreadable.
 
-- `outputs/segments.csv`
-- `outputs/retention_priority.csv`
+Retrieval selected the expected policy for all 12 questions with a supporting policy (12/12, 100%). It abstained on all 4 unsupported questions (4/16 total), and mean expected-fact faithfulness was 1.000. These are deterministic fixture-evaluation results, not estimates of real-world model performance.
 
-Expected annual revenue at risk is estimated as churn probability multiplied by average successful recharge and 12. High/Medium/Low risk bands and priority tiers are relative thirds of this synthetic cohort, not calibrated business thresholds.
+`llm_client.py` exposes the local mock through a stable client interface; `copilot.py` is the Part D command-line entry point. The supplied `mock_llm.py` remains unchanged and performs no network requests.
 
-### Part D — support copilot
+## Limitations and Next Steps
 
-- `outputs/ticket_classification.csv`: predicted and known synthetic ticket labels plus urgency.
-- `outputs/ticket_extractions.jsonl`: validated extracted fields; unreadable tickets are explicitly marked.
-- `outputs/rag_eval.csv`: retrieved policy, hit against the provided evaluation key, mock answer, abstention, and expected-fact faithfulness.
-- `outputs/retention_briefs.jsonl`: policy-based action recommendations for the 25 highest expected-loss subscribers.
+This pipeline uses fully synthetic data and one seeded holdout. The churn probabilities and relative thirds are not calibrated for real subscribers. Recharge records do not preserve historical plan IDs, so revenue-by-plan SQL groups by the subscriber's snapshot plan. The policy retriever uses lightweight lexical matching, and the mock is not a production language model.
 
-Retention recommendations are guidance only. The generated data does not contain recent-offer history, so each brief instructs the agent to check the 180-day exclusion and obtain retention-desk approval before presenting an offer.
-
-## Limitations
-
-This is a deterministic capstone workflow on synthetic data, not a production churn or customer-support system. The model is trained and evaluated on one random holdout; its probabilities and relative priority bands are not calibrated for real subscribers. Policy retrieval uses lightweight lexical matching, and the local mock is not a substitute for a production LLM or human review.
+Before any real-world use, validate on representative, consented data; assess temporal and segment-level performance; calibrate probabilities and business thresholds; review privacy and retention controls; and require human approval for customer-facing actions. Retention briefs also require checking the 180-day offer exclusion and obtaining retention-desk approval.
