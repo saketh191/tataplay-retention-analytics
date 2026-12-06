@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated synthetic inputs, cleaned data, database, and pipeline outputs
+data/raw/
+data/policies/
+data/clean/*.csv
+data/tataplay.db*
+outputs/*
+!outputs/.gitkeep
